@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Methods and National Context Appendix — Canadian Corrections Research</title>
+  <style>
+    :root {
+      --navy: #1E3A5F;
+      --teal: #0F766E;
+      --amber: #B45309;
+      --ink: #1F2933;
+      --muted: #52606D;
+      --border: #D9E2EC;
+      --tint: #F4F7FA;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #ffffff;
+      color: var(--ink);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      background: var(--navy);
+      color: #ffffff;
+      padding: 8px 14px;
+      text-decoration: none;
+    }
+    .skip-link:focus { left: 12px; top: 12px; outline: 3px solid var(--amber); }
+    a { color: var(--navy); }
+    a:focus-visible, [tabindex]:focus-visible { outline: 2.5px solid var(--amber); outline-offset: 2px; }
+    .wrap { max-width: 1060px; margin: 0 auto; padding: 24px; }
+    .eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-weight: 700;
+      border-top: 3px solid var(--navy);
+      padding-top: 8px;
+      margin-bottom: 6px;
+    }
+    nav.toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 10px 12px;
+      background: var(--tint);
+      border: 1px solid var(--border);
+      margin: 12px 0 18px;
+      font-size: 12.5px;
+    }
+    h1 { font-size: 24px; margin: 0 0 8px; }
+    h2 { font-size: 17px; color: var(--navy); border-bottom: 1.5px solid var(--border); padding-bottom: 4px; margin: 24px 0 10px; }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); margin: 10px 0 16px; }
+    table { width: 100%; border-collapse: collapse; font-size: 12px; font-variant-numeric: tabular-nums; }
+    th, td { padding: 6px 8px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+    thead th { background: var(--tint); border-bottom: 1.5px solid var(--navy); font-weight: 700; }
+    .num { text-align: right; white-space: nowrap; }
+    .strong { font-weight: 700; }
+    .sep-col { border-left: 2px solid var(--navy); background: #FAFBFD; }
+    tr.ont-row { background: #F0F5FA; }
+    tr.agg-row { background: #F8FAFC; border-top: 2px solid var(--navy); }
+    tr.summary-row td, tr.summary-row th { background: #F0F5FA; font-weight: 600; border-top: 1.5px solid var(--navy); }
+    figure { margin: 12px 0 16px; border: 1px solid var(--border); padding: 8px; }
+    figcaption { font-size: 11.5px; color: var(--muted); padding: 6px 4px 2px; }
+    .callout { border-left: 4px solid var(--navy); background: var(--tint); padding: 10px 14px; margin: 10px 0 14px; }
+    footer { border-top: 1px solid var(--border); margin-top: 24px; padding-top: 10px; font-size: 12px; color: var(--muted); }
+    @media (max-width: 680px) { .wrap { padding: 14px; } h1 { font-size: 20px; } }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="wrap">
+    <header>
+      <div class="eyebrow">Methods &amp; National Context Appendix &middot; Statistics Canada Table 35-10-0014-01</div>
+      <h1>Coverage, methodological breaks, reconciliation audit, and national context</h1>
+      <p>Companion technical appendix to the <a href="ontario_custodial_admissions_brief.html">Ontario Evidence Brief</a> (also available as a <a href="ontario_custodial_admissions_brief.pdf">two-page PDF</a>) and canonical <a href="../METHODS.md">METHODS.md</a>.</p>
+      <nav class="toc" aria-label="Appendix sections">
+        <a href="#coverage">1. Jurisdiction coverage &amp; peer eligibility</a>
+        <a href="#balanced">2. Balanced 4-province CCSS peer group</a>
+        <a href="#aggregate">3. Published aggregate audit (Note 4)</a>
+        <a href="#reconciliation">4. Reconciliation &amp; missingness exceptions</a>
+        <a href="#notes">5. Source metadata notes</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section id="coverage">
+        <h2>1. Jurisdiction coverage and balanced-comparison eligibility</h2>
+        <div class="callout">
+          <strong>Why a 24-year national panel cannot be pooled without breaks:</strong> Across 2000/2001–2023/2024, almost every jurisdiction transitioned across survey instruments (ACS &rarr; ICSS &rarr; CCSS) or experienced multi-year missing periods (Alberta, PEI, New Brunswick, British Columbia, Newfoundland and Labrador, Northwest Territories, Nunavut). Within the 2019/2020–2023/2024 primary window, all 13 individual jurisdictions publish numeric custodial cells, but only <strong>five provinces</strong>—<strong>Ontario</strong> plus the four peer provinces (<strong>Alberta, British Columbia, Nova Scotia, Saskatchewan</strong>)—reported continuously under CCSS with complete non-zero components and no mid-period survey transition.
+        </div>
+
+        <figure>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" role="img" aria-labelledby="fig3-title fig3-desc" style="width:100%;height:auto;display:block;background:#ffffff;">
+<title id="fig3-title">Remand share of custodial admissions by jurisdiction, 2019/2020 versus 2023/2024</title>
+<desc id="fig3-desc">Dumbbell chart comparing 2019/2020 and 2023/2024 remand shares across all 13 Canadian provinces and territories, with the published Provinces and territories aggregate displayed separately at the bottom.</desc>
+<rect x="0" y="0" width="900" height="470" fill="#ffffff"/>
+<text x="14" y="22" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#1F2933">Remand share by jurisdiction: 2019/2020 (open circle) to 2023/2024 (filled circle)</text>
+<text x="14" y="38" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="10" fill="#52606D">Unit: % of total custodial admission events. Inter-jurisdictional comparisons require caution (Notes 2, 4, 6, 7, 9, 14, 15).</text>
+<line x1="232.0" y1="52" x2="232.0" y2="430" stroke="#ECEFF3" stroke-width="1"/>
+<text x="232.0" y="47" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#52606D">0%</text>
+<line x1="335.2" y1="52" x2="335.2" y2="430" stroke="#ECEFF3" stroke-width="1"/>
+<text x="335.2" y="47" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#52606D">20%</text>
+<line x1="438.4" y1="52" x2="438.4" y2="430" stroke="#ECEFF3" stroke-width="1"/>
+<text x="438.4" y="47" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#52606D">40%</text>
+<line x1="541.6" y1="52" x2="541.6" y2="430" stroke="#ECEFF3" stroke-width="1"/>
+<text x="541.6" y="47" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#52606D">60%</text>
+<line x1="644.8" y1="52" x2="644.8" y2="430" stroke="#ECEFF3" stroke-width="1"/>
+<text x="644.8" y="47" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#52606D">80%</text>
+<line x1="748.0" y1="52" x2="748.0" y2="430" stroke="#ECEFF3" stroke-width="1"/>
+<text x="748.0" y="47" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#52606D">100%</text>
+<text x="222" y="76.0" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="10" font-weight="400" fill="#1F2933">Quebec</text>
+<line x1="572.0" y1="72.0" x2="657.3" y2="72.0" stroke="#64748B" stroke-width="2.2"/>
+<circle cx="572.0" cy="72.0" r="4.2" fill="#ffffff" stroke="#64748B" stroke-width="1.8"/>
+<circle cx="657.3" cy="72.0" r="4.4" fill="#64748B"/>
+<text x="758" y="75.5" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" fill="#3E4C59">82.4% (+16.5 pp; remand −1,382)</text>
+<text x="222" y="100.0" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="10" font-weight="400" fill="#1F2933">Northwest Territories</text>
+<line x1="619.1" y1="96.0" x2="640.1" y2="96.0" stroke="#64748B" stroke-width="2.2"/>
+<circle cx="619.1" cy="96.0" r="4.2" fill="#ffffff" stroke="#64748B" stroke-width="1.8"/>
+<circle cx="640.1" cy="96.0" r="4.4" fill="#64748B"/>
+<text x="758" y="99.5" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" fill="#3E4C59">79.1% (+4.1 pp; remand −419)</text>
+<text x="222" y="124.0" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="10" font-weight="400" fill="#1F2933">Nunavut</text>
+<line x1="553.7" y1="120.0" x2="627.9" y2="120.0" stroke="#64748B" stroke-width="2.2"/>
+<circle cx="553.7" cy="120.0" r="4.2" fill="#ffffff" stroke="#64748B" stroke-width="1.8"/>
+<circle cx="627.9" cy="120.0" r="4.4" fill="#64748B"/>
+<text x="758" y="123.5" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" fill="#3E4C59">76.7% (+14.4 pp; remand −130)</text>
+<text x="222" y="148.0" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="10" font-weight="400" fill="#1F2933">Newfoundland and Labrador</text>
+<line x1="516.4" y1="144.0" x2="611.7" y2="144.0" stroke="#64748B" stroke-width="2.2"/>
+<circle cx="516.4" cy="144.0" r="4.2" fill="#ffffff" stroke="#64748B" stroke-width="1.8"/>
+<circle cx="611.7" cy="144.0" r="4.4" fill="#64748B"/>
+<text x="758" y="147.5" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" fill="#3E4C59">73.6% (+18.5 pp; remand +474)</text>
+<text x="222" y="172.0" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="10" font-weight="400" fill="#1F2933">Nova Scotia</text>
+<line x1="594.7" y1="168.0" x2="609.9" y2="168.0" stroke="#0F766E" stroke-width="2.2"/>
+<circle cx="594.7" cy="168.0" r="4.2" fill="#ffffff" stroke="#0F766E" stroke-width="1.8"/>
+<circle cx="609.9" cy="168.0" r="4.4" fill="#0F766E"/>
+<text x="758" y="171.5" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" fill="#3E4C59">73.2% (+3.0 pp; remand −182)</text>
+<text x="222" y="196.0" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="10" font-weight="400" fill="#1F2933">Yukon</text>
+<line x1="641.5" y1="192.0" x2="600.2" y2="192.0" stroke="#64748B" stroke-width="2.2"/>
+<circle cx="641.5" cy="192.0" r="4.2" fill="#ffffff" stroke="#64748B" stroke-width="1.8"/>
+<circle cx="600.2" cy="192.0" r="4.4" fill="#64748B"/>
+<text x="758" y="195.5" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" fill="#3E4C59">71.4% (−8.0 pp; remand −7)</text>
+<text x="222" y="220.0" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="10" font-weight="400" fill="#1F2933">Saskatchewan</text>
+<line x1="566.7" y1="216.0" x2="586.7" y2="216.0" stroke="#0F766E" stroke-width="2.2"/>
+<circle cx="566.7" cy="216.0" r="4.2" fill="#ffffff" stroke="#0F766E" stroke-width="1.8"/>
+<circle cx="586.7" cy="216.0" r="4.4" fill="#0F766E"/>
+<text x="758" y="219.5" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" fill="#3E4C59">68.7% (+3.9 pp; remand +657)</text>
+<text x="222" y="244.0" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="10" font-weight="400" fill="#1F2933">Manitoba</text>
+<line x1="484.2" y1="240.0" x2="567.0" y2="240.0" stroke="#64748B" stroke-width="2.2"/>
+<circle cx="484.2" cy="240.0" r="4.2" fill="#ffffff" stroke="#64748B" stroke-width="1.8"/>
+<circle cx="567.0" cy="240.0" r="4.4" fill="#64748B"/>
+<text x="758" y="243.5" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" fill="#3E4C59">64.9% (+16.0 pp; remand −4,013)</text>
+<text x="222" y="268.0" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="10" font-weight="400" fill="#1F2933">British Columbia</text>
+<line x1="532.5" y1="264.0" x2="557.4" y2="264.0" stroke="#0F766E" stroke-width="2.2"/>
+<circle cx="532.5" cy="264.0" r="4.2" fill="#ffffff" stroke="#0F766E" stroke-width="1.8"/>
+<circle cx="557.4" cy="264.0" r="4.4" fill="#0F766E"/>
+<text x="758" y="267.5" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" fill="#3E4C59">63.1% (+4.8 pp; remand −3,715)</text>
+<text x="222" y="292.0" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="10" font-weight="400" fill="#1F2933">Alberta</text>
+<line x1="498.9" y1="288.0" x2="549.8" y2="288.0" stroke="#0F766E" stroke-width="2.2"/>
+<circle cx="498.9" cy="288.0" r="4.2" fill="#ffffff" stroke="#0F766E" stroke-width="1.8"/>
+<circle cx="549.8" cy="288.0" r="4.4" fill="#0F766E"/>
+<text x="758" y="291.5" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" fill="#3E4C59">61.6% (+9.9 pp; remand −319)</text>
+<rect x="8" y="301.0" width="884" height="22" fill="#F0F5FA"/>
+<text x="222" y="316.0" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" fill="#1F2933">Ontario</text>
+<line x1="507.1" y1="312.0" x2="532.1" y2="312.0" stroke="#1E3A5F" stroke-width="2.2"/>
+<circle cx="507.1" cy="312.0" r="4.2" fill="#ffffff" stroke="#1E3A5F" stroke-width="1.8"/>
+<circle cx="532.1" cy="312.0" r="4.4" fill="#1E3A5F"/>
+<text x="758" y="315.5" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" fill="#3E4C59">58.2% (+4.8 pp; remand −584)</text>
+<text x="222" y="340.0" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="10" font-weight="400" fill="#1F2933">New Brunswick</text>
+<line x1="457.6" y1="336.0" x2="514.5" y2="336.0" stroke="#64748B" stroke-width="2.2"/>
+<circle cx="457.6" cy="336.0" r="4.2" fill="#ffffff" stroke="#64748B" stroke-width="1.8"/>
+<circle cx="514.5" cy="336.0" r="4.4" fill="#64748B"/>
+<text x="758" y="339.5" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" fill="#3E4C59">54.7% (+11.0 pp; remand +173)</text>
+<text x="222" y="364.0" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="10" font-weight="400" fill="#1F2933">Prince Edward Island</text>
+<line x1="404.7" y1="360.0" x2="404.9" y2="360.0" stroke="#B45309" stroke-width="2.2"/>
+<circle cx="404.7" cy="360.0" r="4.2" fill="#ffffff" stroke="#B45309" stroke-width="1.8"/>
+<circle cx="404.9" cy="360.0" r="4.4" fill="#B45309"/>
+<text x="758" y="363.5" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" fill="#3E4C59">33.5% (+0.0 pp; remand +120)</text>
+<line x1="12" y1="388.0" x2="888" y2="388.0" stroke="#CBD2D9" stroke-width="1.2" stroke-dasharray="4,3"/>
+<text x="14" y="400.0" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.8" font-weight="600" fill="#52606D">Published aggregate (kept strictly separate; never summed with provinces)</text>
+<rect x="8" y="407.0" width="884" height="22" fill="#F8FAFC"/>
+<text x="222" y="422.0" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" fill="#1F2933">Provinces and territories</text>
+<line x1="521.4" y1="418.0" x2="566.0" y2="418.0" stroke="#334155" stroke-width="2.2"/>
+<circle cx="521.4" cy="418.0" r="4.2" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
+<circle cx="566.0" cy="418.0" r="4.4" fill="#334155"/>
+<text x="758" y="421.5" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" fill="#3E4C59">64.7% (+8.6 pp; remand −9,327)</text>
+<text x="14" y="458" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" fill="#52606D">Colour key: Navy = Ontario (primary case); Teal = 4 continuous-CCSS peers (AB, BC, NS, SK); Amber = PEI (2022/2023 CCSS break); Slate = ICSS/ACS jurisdictions.</text>
+</svg>
+          <figcaption><strong>Figure A1.</strong> Remand share in 2019/2020 vs 2023/2024 across all 13 provinces and territories, with the published <em>Provinces and territories</em> aggregate shown strictly separately at the bottom.</figcaption>
+        </figure>
+
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Jurisdiction coverage and peer inclusion table">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Jurisdiction</th>
+                <th scope="col" class="num">Custody (24y)</th>
+                <th scope="col" class="num">All 4 cust. (24y)</th>
+                <th scope="col" class="num">Community (24y)</th>
+                <th scope="col" class="num">Complete (19–24)</th>
+                <th scope="col">Survey regime (2019/2020–2023/2024)</th>
+                <th scope="col">Notes</th>
+                <th scope="col">Comparison status</th>
+                <th scope="col">Documented rationale</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="">
+              <th scope="row">Alberta</th>
+              <td class="num">16/24</td>
+              <td class="num">16/24</td>
+              <td class="num">21/24</td>
+              <td class="num">5/5</td>
+              <td>CCSS (since 2015/2016)</td>
+              <td>11, 2, 28</td>
+              <td><strong>Included (CCSS peer)</strong></td>
+              <td>Continuous CCSS reporting with complete non-zero components across 2019/2020-2023/2024 (Notes 11, 28; historical revisions through 2020/2021 incorporated).</td>
+            </tr><tr class="">
+              <th scope="row">British Columbia</th>
+              <td class="num">24/24</td>
+              <td class="num">21/24</td>
+              <td class="num">24/24</td>
+              <td class="num">5/5</td>
+              <td>CCSS (since 2016/2017)</td>
+              <td>12, 2</td>
+              <td><strong>Included (CCSS peer)</strong></td>
+              <td>Continuous CCSS reporting with complete non-zero components across 2019/2020-2023/2024 (Note 12).</td>
+            </tr><tr class="">
+              <th scope="row">Manitoba</th>
+              <td class="num">24/24</td>
+              <td class="num">24/24</td>
+              <td class="num">24/24</td>
+              <td class="num">5/5</td>
+              <td>ACS (aggregate)</td>
+              <td>25, 2</td>
+              <td><strong>Excluded</strong></td>
+              <td>Aggregate ACS survey (Note 2); abrupt drop in Other custodial statuses from 7,849 (2019/2020) to 280-439 (2020/2021-2023/2024).</td>
+            </tr><tr class="">
+              <th scope="row">New Brunswick</th>
+              <td class="num">23/24</td>
+              <td class="num">23/24</td>
+              <td class="num">24/24</td>
+              <td class="num">5/5</td>
+              <td>ICSS</td>
+              <td>8, 2</td>
+              <td><strong>Excluded</strong></td>
+              <td>Reports via ICSS rather than CCSS throughout 2019/2020-2023/2024 (Notes 2, 8).</td>
+            </tr><tr class="">
+              <th scope="row">Newfoundland and Labrador</th>
+              <td class="num">24/24</td>
+              <td class="num">23/24</td>
+              <td class="num">24/24</td>
+              <td class="num">5/5</td>
+              <td>ICSS (adult)</td>
+              <td>5, 2</td>
+              <td><strong>Excluded</strong></td>
+              <td>Reports adult data via ICSS rather than CCSS; Note 5 excludes short RCMP-managed remands.</td>
+            </tr><tr class="">
+              <th scope="row">Northwest Territories</th>
+              <td class="num">24/24</td>
+              <td class="num">15/24</td>
+              <td class="num">15/24</td>
+              <td class="num">5/5</td>
+              <td>ACS (aggregate)</td>
+              <td>14, 2</td>
+              <td><strong>Excluded</strong></td>
+              <td>Aggregate ACS survey (Note 2); CSV publishes 0 for Other custodial statuses while Note 14 states unavailable since 2007/2008.</td>
+            </tr><tr class="">
+              <th scope="row">Nova Scotia</th>
+              <td class="num">24/24</td>
+              <td class="num">24/24</td>
+              <td class="num">24/24</td>
+              <td class="num">5/5</td>
+              <td>CCSS (since 2018/2019)</td>
+              <td>7, 2</td>
+              <td><strong>Included (CCSS peer)</strong></td>
+              <td>Continuous CCSS reporting with complete non-zero components across 2019/2020-2023/2024 (Note 7: remand includes federal court holds).</td>
+            </tr><tr class="">
+              <th scope="row">Nunavut</th>
+              <td class="num">24/24</td>
+              <td class="num">6/24</td>
+              <td class="num">23/24</td>
+              <td class="num">5/5</td>
+              <td>ACS (aggregate)</td>
+              <td>15, 2</td>
+              <td><strong>Excluded</strong></td>
+              <td>Aggregate ACS survey (Note 2); CSV publishes 0 for Other custodial statuses while Note 15 states unavailable for all years.</td>
+            </tr><tr class="ont-row">
+              <th scope="row">Ontario</th>
+              <td class="num">24/24</td>
+              <td class="num">24/24</td>
+              <td class="num">24/24</td>
+              <td class="num">5/5</td>
+              <td>CCSS (since 2019/2020)</td>
+              <td>9, 2</td>
+              <td><strong>Primary case</strong></td>
+              <td>Focal jurisdiction; CCSS with expanded legal holds from 2019/2020 onward (Note 9).</td>
+            </tr><tr class="">
+              <th scope="row">Prince Edward Island</th>
+              <td class="num">21/24</td>
+              <td class="num">12/24</td>
+              <td class="num">21/24</td>
+              <td class="num">5/5</td>
+              <td>ICSS -&gt; CCSS (2022/2023)</td>
+              <td>6, 2, 28</td>
+              <td><strong>Excluded</strong></td>
+              <td>Documented mid-period survey transition to CCSS in 2022/2023 (Note 6); 2022/2023 added in 2023/2024 (Note 28).</td>
+            </tr><tr class="">
+              <th scope="row">Quebec</th>
+              <td class="num">24/24</td>
+              <td class="num">24/24</td>
+              <td class="num">24/24</td>
+              <td class="num">5/5</td>
+              <td>ACS (aggregate)</td>
+              <td>27, 2</td>
+              <td><strong>Excluded</strong></td>
+              <td>Aggregate ACS survey (Note 2); abrupt drop in Other custodial statuses from 2,444 (2019/2020) to 1-7 (2020/2021-2023/2024); health emergency note (Note 27).</td>
+            </tr><tr class="">
+              <th scope="row">Saskatchewan</th>
+              <td class="num">24/24</td>
+              <td class="num">24/24</td>
+              <td class="num">24/24</td>
+              <td class="num">5/5</td>
+              <td>CCSS (since 2016/2017)</td>
+              <td>10, 2</td>
+              <td><strong>Included (CCSS peer)</strong></td>
+              <td>Continuous CCSS reporting with complete non-zero components across 2019/2020-2023/2024 (Note 10).</td>
+            </tr><tr class="">
+              <th scope="row">Yukon</th>
+              <td class="num">24/24</td>
+              <td class="num">24/24</td>
+              <td class="num">24/24</td>
+              <td class="num">5/5</td>
+              <td>ACS (aggregate)</td>
+              <td>29, 2</td>
+              <td><strong>Excluded</strong></td>
+              <td>Aggregate ACS survey (Note 2); small annual counts (267-439 total custody).</td>
+            </tr><tr class="agg-row">
+              <th scope="row">Provinces and territories</th>
+              <td class="num">24/24</td>
+              <td class="num">24/24</td>
+              <td class="num">24/24</td>
+              <td class="num">5/5</td>
+              <td>Published aggregate</td>
+              <td>3, 4, 26, 28</td>
+              <td><strong>Published aggregate (kept separate)</strong></td>
+              <td>Never included in any sum of provinces (Note 4); reflects underlying jurisdictional breaks including PEI 2022/2023.</td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="balanced">
+        <h2>2. Balanced 4-province CCSS peer comparison vs separate published aggregate</h2>
+        <p>The balanced peer series sums raw admission counts across <strong>Alberta, British Columbia, Nova Scotia and Saskatchewan</strong> and calculates remand share strictly as the <strong>ratio of summed counts</strong> (<code>100 × sum(Remand) / sum(Total custodial admissions)</code>), never as an unweighted average of provincial percentages. The published <em>Provinces and territories</em> aggregate is displayed strictly separately to the right of the divider and is never summed with provinces.</p>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Balanced CCSS peer group and published aggregate comparison">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Fiscal year</th>
+                <th scope="col" class="num">4-peer Remand</th>
+                <th scope="col" class="num">4-peer Sentenced</th>
+                <th scope="col" class="num">4-peer Other</th>
+                <th scope="col" class="num">4-peer Total custody</th>
+                <th scope="col" class="num">4-peer Share</th>
+                <th scope="col" class="num sep-col">Published agg. Remand</th>
+                <th scope="col" class="num">Published agg. Custody</th>
+                <th scope="col" class="num">Published agg. Share</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+              <th scope="row">2019/2020</th>
+              <td class="num">39,630</td>
+              <td class="num">25,484</td>
+              <td class="num">4,098</td>
+              <td class="num strong">69,212</td>
+              <td class="num strong">57.26%</td>
+              <td class="num sep-col">127,458</td>
+              <td class="num">227,226</td>
+              <td class="num">56.09%</td>
+            </tr><tr>
+              <th scope="row">2020/2021</th>
+              <td class="num">29,000</td>
+              <td class="num">14,786</td>
+              <td class="num">3,192</td>
+              <td class="num strong">46,978</td>
+              <td class="num strong">61.73%</td>
+              <td class="num sep-col">89,666</td>
+              <td class="num">144,007</td>
+              <td class="num">62.27%</td>
+            </tr><tr>
+              <th scope="row">2021/2022</th>
+              <td class="num">31,008</td>
+              <td class="num">15,519</td>
+              <td class="num">3,240</td>
+              <td class="num strong">49,767</td>
+              <td class="num strong">62.31%</td>
+              <td class="num sep-col">92,673</td>
+              <td class="num">149,921</td>
+              <td class="num">61.81%</td>
+            </tr><tr>
+              <th scope="row">2022/2023</th>
+              <td class="num">33,190</td>
+              <td class="num">16,139</td>
+              <td class="num">3,208</td>
+              <td class="num strong">52,537</td>
+              <td class="num strong">63.17%</td>
+              <td class="num sep-col">103,420</td>
+              <td class="num">164,301</td>
+              <td class="num">62.95%</td>
+            </tr><tr>
+              <th scope="row">2023/2024</th>
+              <td class="num">36,071</td>
+              <td class="num">17,584</td>
+              <td class="num">2,343</td>
+              <td class="num strong">55,998</td>
+              <td class="num strong">64.41%</td>
+              <td class="num sep-col">118,131</td>
+              <td class="num">182,521</td>
+              <td class="num">64.72%</td>
+            </tr><tr class="summary-row">
+          <th scope="row">Change 2019/2020→2023/2024</th>
+          <td class="num">−3,559 (−9.0%)</td>
+          <td class="num">−7,900 (−31.0%)</td>
+          <td class="num">−1,755 (−42.8%)</td>
+          <td class="num strong">−13,214 (−19.1%)</td>
+          <td class="num strong">+7.16 pp</td>
+          <td class="num sep-col">−9,327 (−7.3%)</td>
+          <td class="num">−44,705 (−19.7%)</td>
+          <td class="num">+8.63 pp</td>
+        </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>In the balanced four-province CCSS peer group, summed remand admissions fell by <strong>3,559 (−8.98%)</strong> while summed total custodial admissions fell by <strong>13,214 (−19.09%)</strong>, raising the peer remand share by <strong>+7.16 percentage points</strong> (57.26% to 64.41%). This mirrors Ontario’s opposite-sign pattern (remand −1.37%, share +4.83 pp), though inter-jurisdictional operational differences (Note 2) and Nova Scotia’s federal court-hold classification (Note 7) still warrant caution.</p>
+      </section>
+
+      <section id="aggregate">
+        <h2>3. Published aggregate coverage audit (Note 4)</h2>
+        <p>Across all 24 fiscal years, the published <em>Provinces and territories</em> custodial total equals the exact sum of the jurisdictions reporting in that year (<code>diff_custody = 0</code> in every year). However, because non-reporting jurisdictions are omitted from the published total (Note 4), national totals before 2018/2019 reflect changing geographic coverage rather than a constant Canada-wide denominator:</p>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Years where published aggregate omits jurisdictions or components">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Fiscal year</th>
+                <th scope="col" class="num">Reporting cust.</th>
+                <th scope="col" class="num">Published custody</th>
+                <th scope="col" class="num">Published − sum</th>
+                <th scope="col">Jurisdictions missing Total custody</th>
+                <th scope="col">Jurisdictions missing Other custodial</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                  <th scope="row">2000/2001</th>
+                  <td class="num">11/13</td>
+                  <td class="num">201,357</td>
+                  <td class="num">0</td>
+                  <td>Alberta, New Brunswick</td>
+                  <td>Newfoundland and Labrador, Nunavut, Prince Edward Island</td>
+                </tr><tr>
+                  <th scope="row">2001/2002</th>
+                  <td class="num">12/13</td>
+                  <td class="num">205,885</td>
+                  <td class="num">0</td>
+                  <td>Alberta</td>
+                  <td>Nunavut, Prince Edward Island</td>
+                </tr><tr>
+                  <th scope="row">2002/2003</th>
+                  <td class="num">12/13</td>
+                  <td class="num">211,092</td>
+                  <td class="num">0</td>
+                  <td>Alberta</td>
+                  <td>Nunavut, Prince Edward Island</td>
+                </tr><tr>
+                  <th scope="row">2003/2004</th>
+                  <td class="num">12/13</td>
+                  <td class="num">206,403</td>
+                  <td class="num">0</td>
+                  <td>Alberta</td>
+                  <td>Nunavut, Prince Edward Island</td>
+                </tr><tr>
+                  <th scope="row">2004/2005</th>
+                  <td class="num">11/13</td>
+                  <td class="num">204,589</td>
+                  <td class="num">0</td>
+                  <td>Alberta, Prince Edward Island</td>
+                  <td>Nunavut</td>
+                </tr><tr>
+                  <th scope="row">2005/2006</th>
+                  <td class="num">12/13</td>
+                  <td class="num">238,448</td>
+                  <td class="num">0</td>
+                  <td>Prince Edward Island</td>
+                  <td>British Columbia, Nunavut</td>
+                </tr><tr>
+                  <th scope="row">2006/2007</th>
+                  <td class="num">12/13</td>
+                  <td class="num">246,863</td>
+                  <td class="num">0</td>
+                  <td>Prince Edward Island</td>
+                  <td>British Columbia, Nunavut</td>
+                </tr><tr>
+                  <th scope="row">2007/2008</th>
+                  <td class="num">13/13</td>
+                  <td class="num">254,751</td>
+                  <td class="num">0</td>
+                  <td>None</td>
+                  <td>British Columbia, Northwest Territories, Nunavut, Prince Edward Island</td>
+                </tr><tr>
+                  <th scope="row">2008/2009</th>
+                  <td class="num">13/13</td>
+                  <td class="num">255,775</td>
+                  <td class="num">0</td>
+                  <td>None</td>
+                  <td>Northwest Territories, Nunavut, Prince Edward Island</td>
+                </tr><tr>
+                  <th scope="row">2009/2010</th>
+                  <td class="num">13/13</td>
+                  <td class="num">254,551</td>
+                  <td class="num">0</td>
+                  <td>None</td>
+                  <td>Northwest Territories, Nunavut, Prince Edward Island</td>
+                </tr><tr>
+                  <th scope="row">2010/2011</th>
+                  <td class="num">13/13</td>
+                  <td class="num">250,980</td>
+                  <td class="num">0</td>
+                  <td>None</td>
+                  <td>Northwest Territories, Nunavut, Prince Edward Island</td>
+                </tr><tr>
+                  <th scope="row">2011/2012</th>
+                  <td class="num">13/13</td>
+                  <td class="num">251,629</td>
+                  <td class="num">0</td>
+                  <td>None</td>
+                  <td>Northwest Territories, Nunavut, Prince Edward Island</td>
+                </tr><tr>
+                  <th scope="row">2012/2013</th>
+                  <td class="num">12/13</td>
+                  <td class="num">208,444</td>
+                  <td class="num">0</td>
+                  <td>Alberta</td>
+                  <td>Northwest Territories, Nunavut</td>
+                </tr><tr>
+                  <th scope="row">2013/2014</th>
+                  <td class="num">12/13</td>
+                  <td class="num">201,099</td>
+                  <td class="num">0</td>
+                  <td>Alberta</td>
+                  <td>Northwest Territories, Nunavut</td>
+                </tr><tr>
+                  <th scope="row">2014/2015</th>
+                  <td class="num">12/13</td>
+                  <td class="num">197,454</td>
+                  <td class="num">0</td>
+                  <td>Alberta</td>
+                  <td>Northwest Territories, Nunavut</td>
+                </tr><tr>
+                  <th scope="row">2015/2016</th>
+                  <td class="num">13/13</td>
+                  <td class="num">252,006</td>
+                  <td class="num">0</td>
+                  <td>None</td>
+                  <td>Northwest Territories, Nunavut</td>
+                </tr><tr>
+                  <th scope="row">2016/2017</th>
+                  <td class="num">13/13</td>
+                  <td class="num">252,717</td>
+                  <td class="num">0</td>
+                  <td>None</td>
+                  <td>Nunavut</td>
+                </tr><tr>
+                  <th scope="row">2017/2018</th>
+                  <td class="num">13/13</td>
+                  <td class="num">243,540</td>
+                  <td class="num">0</td>
+                  <td>None</td>
+                  <td>Nunavut</td>
+                </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="reconciliation">
+        <h2>4. Reconciliation exceptions, absent rows, and reported zeroes</h2>
+        <p>Across all <strong>336</strong> area-period rows (14 geographies &times; 24 fiscal years), there are <strong>zero</strong> rows where all four custodial measures are present and fail to reconcile (<code>Total custody − Remand − Sentenced − Other custodial = 0</code> in all 284 complete rows). The remaining <strong>52</strong> area-period exceptions arise entirely from missing custodial series (12 rows where all four custodial measures are <code>..</code>; 40 rows where <em>Other custodial statuses</em> is unavailable while total, remand and sentenced are reported—and in every one of those 40 rows, <code>Total custody = Remand + Sentenced</code> exactly):</p>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Reconciliation exceptions by jurisdiction">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Jurisdiction</th>
+                <th scope="col" class="num">Exception rows</th>
+                <th scope="col">Status type</th>
+                <th scope="col">Fiscal years</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+              <th scope="row">Alberta</th>
+              <td class="num">8</td>
+              <td>all_custody_missing</td>
+              <td>2000/2001, 2001/2002, 2002/2003, 2003/2004, 2004/2005, 2012/2013, 2013/2014, 2014/2015</td>
+            </tr><tr>
+              <th scope="row">British Columbia</th>
+              <td class="num">3</td>
+              <td>missing_component</td>
+              <td>2005/2006, 2006/2007, 2007/2008</td>
+            </tr><tr>
+              <th scope="row">New Brunswick</th>
+              <td class="num">1</td>
+              <td>all_custody_missing</td>
+              <td>2000/2001</td>
+            </tr><tr>
+              <th scope="row">Newfoundland and Labrador</th>
+              <td class="num">1</td>
+              <td>missing_component</td>
+              <td>2000/2001</td>
+            </tr><tr>
+              <th scope="row">Northwest Territories</th>
+              <td class="num">9</td>
+              <td>missing_component</td>
+              <td>2007/2008, 2008/2009, 2009/2010, 2010/2011, 2011/2012, 2012/2013, 2013/2014, 2014/2015, 2015/2016</td>
+            </tr><tr>
+              <th scope="row">Nunavut</th>
+              <td class="num">18</td>
+              <td>missing_component</td>
+              <td>2000/2001, 2001/2002, 2002/2003, 2003/2004, 2004/2005, 2005/2006, 2006/2007, 2007/2008, 2008/2009, 2009/2010, 2010/2011, 2011/2012, 2012/2013, 2013/2014, 2014/2015, 2015/2016, 2016/2017, 2017/2018</td>
+            </tr><tr>
+              <th scope="row">Prince Edward Island</th>
+              <td class="num">12</td>
+              <td>all_custody_missing, missing_component</td>
+              <td>2000/2001, 2001/2002, 2002/2003, 2003/2004, 2004/2005, 2005/2006, 2006/2007, 2007/2008, 2008/2009, 2009/2010, 2010/2011, 2011/2012</td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+        <ul>
+          <li><strong>Absent rows vs <code>STATUS=".."</code>:</strong> Exactly <strong>15</strong> core measure cells are physically absent from <code>35100014.csv</code> (all 15 are Nunavut <em>Other custodial statuses</em> from 2000/2001 to 2014/2015), whereas 169 published rows carry explicit <code>STATUS=".."</code>. Both are preserved as SQL <code>NULL</code> / missing and never coerced to zero.</li>
+          <li><strong>Reported zeroes vs metadata notes:</strong> Exactly <strong>24</strong> custodial cells carry a literal numeric <code>0</code> in <code>35100014.csv</code>—all in <em>Other custodial statuses</em> (Alberta 2005/2006–2011/2012, Northwest Territories 2016/2017–2023/2024, Nunavut 2019/2020–2023/2024, PEI 2014/2015–2016/2017, Yukon 2018/2019). Notably, Notes 11, 14 and 15 describe <em>Other custodial statuses</em> as unavailable for those respective spans in Alberta, Northwest Territories and Nunavut; retaining literal zeroes while flagging these notes prevents confusing administrative unavailability with zero true events.</li>
+        </ul>
+      </section>
+
+      <section id="notes">
+        <h2>5. Verbatim Statistics Canada metadata notes (Table 35-10-0014-01)</h2>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Statistics Canada metadata notes">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col" class="num">Note</th>
+                <th scope="col">Official note text (from <code>35100014_MetaData.csv</code>)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                  <th scope="row" class="num">1</th>
+                  <td>This product is based on data from the Adult Correctional Services Survey (ACS), the Integrated Correctional Services Survey (ICSS) and the Canadian Correctional Services Survey (CCSS). The ACS, the ICSS and CCSS are administered by the Canadian Centre for Justice and Community Safety Statistics (Statistics Canada) in collaboration with adult provincial/territorial and federal correctional systems responsible for correctional services in Canada. These surveys collect statistical information on the delivery of adult correctional services and provide important indicators as to the nature and characteristics of correctional case-flow.</td>
+                </tr><tr>
+                  <th scope="row" class="num">2</th>
+                  <td>The Adult Correctional Services Survey (ACS) is an aggregate survey whose reporting jurisdictions currently include: Quebec, Manitoba, Yukon, Northwest Territories, and Nunavut. The Integrated Correctional Services Survey (ICSS) is a microdata survey which supplies data to the ACS. Reporting jurisdictions currently include: Newfoundland and Labrador (adult) and New Brunswick. The Canadian Correctional Services Survey (CCSS) is a new microdata survey being implemented to replace the ICSS. Reporting jurisdictions currently include: Newfoundland and Labrador (youth), Prince Edward Island, Nova Scotia, Ontario, Saskatchewan, Alberta, British Columbia and Correctional Service Canada. Data for Alberta are not available from 2012/2013 to 2015/2016. For all CCSS and ICSS data respondents, comparisons to data prior to their implementation to the microdata survey should be made with caution. Data are based on a fiscal year (April 1 through March 31). Due to rounding, figures may not add to totals. These data are administrative data. Although the surveys attempt to standardize the way in which data are reported, limitations due to differences among jurisdictional operations may restrict uniform application of the definitions in some situations. For this reason, inter-jurisdictional comparisons of the data should be made with caution.</td>
+                </tr><tr>
+                  <th scope="row" class="num">3</th>
+                  <td>Provincial and territorial sentenced admissions include provincial and territorial inmate admissions as well as federal inmates admitted to the provincial and territorial system prior to being transferred to a federal penitentiary.</td>
+                </tr><tr>
+                  <th scope="row" class="num">4</th>
+                  <td>The total does not necessarily represent all provinces and territories as there are variations in the availability of data for certain jurisdictions and years. Comparison among years at the national level should be made with caution. Detailed data availability information can be found in the notes associated to the provinces or territories.</td>
+                </tr><tr>
+                  <th scope="row" class="num">5</th>
+                  <td>Newfoundland and Labrador began reporting to the Integrated Correctional Services Survey in 2001/2002. Comparisons to data from previous years should be made with caution. Remand admission data exclude remands involving short periods of incarceration as these are managed by the RCMP. Other custodial status admissions data for 2000/2001 are not available.</td>
+                </tr><tr>
+                  <th scope="row" class="num">6</th>
+                  <td>In Prince Edward Island, all data for 2004/2005 to 2006/2007; and, other custodial status admissions data prior to 2012/2013 are not available. Prince Edward Island began reporting to the Canadian Correctional Services Survey in 2022/2023. Comparisons to data from previous years should be made with caution.</td>
+                </tr><tr>
+                  <th scope="row" class="num">7</th>
+                  <td>Nova Scotia began reporting to the Integrated Correctional Services Survey in 2002/2003. Comparisons to data from previous years should be made with caution. In 2018/2019, Nova Scotia admissions counts were compiled from a new source, the Canadian Correctional Services Survey. Some changes from previous years may be due to this transition and the methodological differences between sources. Caution should be used when making comparisons to previous years. The remand category includes individuals from a federal facility who are temporarily held in provincial custody to attend court. Subsequent surveys will reclassify these admissions as “Other Temporary Detention”.</td>
+                </tr><tr>
+                  <th scope="row" class="num">8</th>
+                  <td>New Brunswick began reporting to the Integrated Correctional Services Survey in 2002/2003. Comparisons to data from previous years should be made with caution. Prior to 2002/2003, only those offenders who were admitted and released during the calendar year are represented in sentenced admissions by sex, Aboriginal identity, and median age on admission. Custodial admission data for 2000/2001 are not available.</td>
+                </tr><tr>
+                  <th scope="row" class="num">9</th>
+                  <td>Ontario began reporting to the Integrated Correctional Services Survey in 2003/2004. Comparisons to data from previous years should be made with caution. In 2019/2020, Ontario began reporting adult corrections data to a new survey, the Canadian Correctional Services Survey. Some additional legal hold status types were added to the “other temporary detention” category, resulting in increases in custody admissions from previous cycles, where data was collected by the Integrated Correctional Services Survey.  Caution should be used when making comparisons to previous years.</td>
+                </tr><tr>
+                  <th scope="row" class="num">10</th>
+                  <td>Saskatchewan began reporting to the Integrated Correctional Services Survey in 2001/2002. Comparisons to data from previous years should be made with caution. As of 2015/2016, community service, restitution and electronic monitoring are considered to be either probation or conditional sentence admissions, depending on the type of order with which they are associated. Previously, they were considered stand-alone legal statuses. Saskatchewan began reporting to the Canadian Correctional Services Survey in 2016/2017. Comparisons to data from previous years should be made with caution.</td>
+                </tr><tr>
+                  <th scope="row" class="num">11</th>
+                  <td>Alberta began reporting community supervision data to the Integrated Correctional Services Survey in 2003/2004. Comparisons to data from previous years should be made with caution. Up to 2011/2012, Alberta used a different counting methodology whereby an admission to custody is counted once, regardless of change in status. The Canadian Centre for Justice and Community Safety Statistics (CCJCSS) methodology counts an admission as a movement from one status in correctional services to another. For instance, an individual who moves from remand to sentenced custody will be counted as one admission to remand and one admission to sentenced custody. As a result, the number of admissions reported by CCJCSS are higher than the number of admissions reported by Alberta between 2005/2006 and 2011/2012. Admissions to custody data prior to 2005/2006 have been excluded due to a system change that occurred in 2005/2006, which altered the methodology by which admissions to custody were calculated. Data from 2012/2013 to 2014/2015, custodial admissions data by median age for all reference periods and other custodial status admissions up to 2011/2012 are not available. From 2015/2016, Alberta data are reported through a new data collection vehicle, the Canadian Correctional Services Survey (CCSS), and admissions data are reported as per the standard CCJCSS methodology. In 2022/2023, new data from the CCSS for Alberta for 2015/2016 were released. In addition, data from 2016/2017 to 2020/2021 were revised due to minor changes in counts resulting from the integration of historical extracts including youth data.</td>
+                </tr><tr>
+                  <th scope="row" class="num">12</th>
+                  <td>British Columbia began reporting to the Integrated Correctional Services Survey in 2008/2009. Comparisons to data from previous years should be made with caution. British Columbia migrated to a new data collection platform called the Canadian Correctional Services Survey (CCSS) from 2016/2017. The CCSS implemented new methodologies which may result in a small increase in custody admissions from previous years. In British Columbia, sentenced admissions counts include immigration holds prior to 2008/2009. Other custodial status admissions represent pre-court lock-ups in a correctional facility. Other custodial status admissions data from 2005/2006 to 2007/2008 are not available. British Columbia began reporting to the Canadian Correctional Services Survey in 2016/2017. Comparisons to data from previous years should be made with caution.</td>
+                </tr><tr>
+                  <th scope="row" class="num">14</th>
+                  <td>The Northwest Territories began reporting community admissions data in 2009/2010. Other custodial status admissions are not available as of from 2007/2008. Community admissions data are not available prior to 2009/2010.</td>
+                </tr><tr>
+                  <th scope="row" class="num">15</th>
+                  <td>Nunavut did not have an inmate data system available to properly calculate any custodial admission data for 2000/2001 (in order to calculate sentence length distributions and medians, and sentenced admissions by median age on admission). Other custodial status admissions for all years are not available. Community admissions data are not available for 2000/2001.</td>
+                </tr><tr>
+                  <th scope="row" class="num">16</th>
+                  <td>Admissions are counted each time a person begins any period of supervision in a correctional institution or in the community. These data describe and measure the flow of persons through correctional services over time. The same person may be included several times in the admission counts where he/she moves from one correctional program to another (e.g., from remand to sentenced custody) or re-enters the system later in the same year. Admissions therefore represent the number of entries of persons, during a fiscal year, to remand, sentenced custody or a community supervision program, regardless of the previous legal status.</td>
+                </tr><tr>
+                  <th scope="row" class="num">17</th>
+                  <td>Total custodial admissions are totals of sentenced (including intermittent sentences), remand and other custodial status admissions.</td>
+                </tr><tr>
+                  <th scope="row" class="num">18</th>
+                  <td>Sentenced custody is the detention of offenders convicted of a crime, either in a federal (two years or more), or a provincial/territorial (less than two years) facility. Sentenced custody admissions include admissions to intermittent sentences.</td>
+                </tr><tr>
+                  <th scope="row" class="num">19</th>
+                  <td>Remand is the detention of a person in custody while awaiting a further court appearance. These persons have not been sentenced and can be held for a number of reasons (e.g., risk that they won&#x27;t appear for their court date, danger to themselves and/or others, risk to re-offend). Remand is the responsibility of provincial/territorial correctional services.</td>
+                </tr><tr>
+                  <th scope="row" class="num">20</th>
+                  <td>Other custodial statuses include persons who are being held in provincial/territorial correctional institutions for lock-ups, parole violations or suspensions, immigration holds, and those who are temporarily detained without warrants of any type.</td>
+                </tr><tr>
+                  <th scope="row" class="num">21</th>
+                  <td>Total community admissions are the sum of probation, conditional sentence, and other community programs. The conditional sentencing option came into effect in 1996/1997.</td>
+                </tr><tr>
+                  <th scope="row" class="num">26</th>
+                  <td>On March 31, 2016, the provincial and territorial total for total custodial admissions, total sentenced admissions and total remand admissions for 2014/2015 were corrected.</td>
+                </tr><tr>
+                  <th scope="row" class="num">27</th>
+                  <td>The health emergency declared by the Government of Quebec on March 13, 2020 had a marked downward effect on the number of admissions to the Quebec Correctional Services during 2020/2021.</td>
+                </tr><tr>
+                  <th scope="row" class="num">28</th>
+                  <td>In 2022/2023, data for 2015/2016 to 2020/2021 were revised for Alberta, therefore figures may not correspond to data previously published. In 2023/2024, data for 2022/2023 were added for Prince Edward Island, therefore totals may not correspond to data previously published.</td>
+                </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      Adapted from Statistics Canada, <em>Adult admissions to correctional services, 2000/2001–2023/2024</em>, <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510001401">Table 35-10-0014-01</a>, under the <a href="https://www.statcan.gc.ca/en/terms-conditions/open-licence">Statistics Canada Open Licence</a>. Independent calculations; no endorsement is implied.
+    </footer>
+  </div>
+</body>
+</html>

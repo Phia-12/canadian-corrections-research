@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 245" role="img" aria-labelledby="fig2-title fig2-desc" style="width:100%;height:auto;display:block;background:#ffffff;">
+<title id="fig2-title">Ontario historical survey breaks (2000/2001–2023/2024) and balanced 4-province CCSS peer comparison (2019/2020–2023/2024)</title>
+<desc id="fig2-desc">Left panel plots Ontario remand share across three disconnected survey regimes: ACS (2000/2001–2002/2003), ICSS (2003/2004–2018/2019), and CCSS (2019/2020–2023/2024), marking the Note 9 break at 2019/2020. Right panel compares Ontario remand share (53.32% to 58.15%, +4.83 pp) with the balanced four-province CCSS peer group (Alberta, British Columbia, Nova Scotia, Saskatchewan: 57.26% to 64.41%, +7.16 pp).</desc>
+<rect x="0" y="0" width="940" height="245" fill="#ffffff"/>
+<text x="12" y="18" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#1F2933">A. Ontario historical context: disconnected survey regimes</text>
+<text x="12" y="33" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#52606D">Remand share (%) — do not link trends across the 2019/2020 Note 9 break</text>
+<text x="506" y="18" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#1F2933">B. Ontario vs 4 continuous-CCSS peers (AB, BC, NS, SK)</text>
+<text x="506" y="33" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#52606D">Ratio of summed counts; published national aggregate kept separate</text>
+<line x1="492" y1="10" x2="492" y2="218" stroke="#E4E7EB" stroke-width="1"/>
+<line x1="48" y1="179.2" x2="462" y2="179.2" stroke="#ECEFF3" stroke-width="1"/>
+<text x="42" y="182.7" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#52606D">50%</text>
+<line x1="48" y1="142.2" x2="462" y2="142.2" stroke="#ECEFF3" stroke-width="1"/>
+<text x="42" y="145.7" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#52606D">55%</text>
+<line x1="48" y1="105.2" x2="462" y2="105.2" stroke="#ECEFF3" stroke-width="1"/>
+<text x="42" y="108.7" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#52606D">60%</text>
+<line x1="48" y1="68.2" x2="462" y2="68.2" stroke="#ECEFF3" stroke-width="1"/>
+<text x="42" y="71.7" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#52606D">65%</text>
+<line x1="48" y1="194" x2="462" y2="194" stroke="#CBD2D9" stroke-width="1"/>
+<rect x="381.0" y="46" width="81.0" height="148" fill="#F4F7FA"/>
+<line x1="93.0" y1="46" x2="93.0" y2="194" stroke="#9AA5B1" stroke-width="1.2" stroke-dasharray="3,3"/>
+<line x1="381.0" y1="46" x2="381.0" y2="194" stroke="#B45309" stroke-width="1.6" stroke-dasharray="4,3"/>
+<text x="96.0" y="57" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#52606D">ICSS (2003/04)</text>
+<text x="377.0" y="57" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#B45309">Note 9 break</text>
+<text x="385.0" y="57" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#1E3A5F">CCSS</text>
+<polyline fill="none" stroke="#94A3B8" stroke-width="1.8" points="48.0,102.4 66.0,92.3 84.0,92.3"/>
+<polyline fill="none" stroke="#64748B" stroke-width="2.0" points="102.0,89.8 120.0,85.1 138.0,77.3 156.0,72.6 174.0,78.3 192.0,82.8 210.0,83.5 228.0,93.7 246.0,104.1 264.0,107.3 282.0,106.0 300.0,96.7 318.0,88.7 336.0,84.3 354.0,82.4 372.0,79.6"/>
+<polyline fill="none" stroke="#1E3A5F" stroke-width="2.6" points="390.0,154.6 408.0,134.2 426.0,143.7 444.0,125.8 462.0,118.9"/>
+<circle cx="390.0" cy="154.6" r="3" fill="#1E3A5F"/>
+<circle cx="408.0" cy="134.2" r="3" fill="#1E3A5F"/>
+<circle cx="426.0" cy="143.7" r="3" fill="#1E3A5F"/>
+<circle cx="444.0" cy="125.8" r="3" fill="#1E3A5F"/>
+<circle cx="462.0" cy="118.9" r="3" fill="#1E3A5F"/>
+<circle cx="372.0" cy="79.6" r="2.8" fill="#64748B"/>
+<text x="368.0" y="73.6" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#475569">63.5%</text>
+<text x="393.0" y="167.6" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#1E3A5F">53.3%</text>
+<text x="462.0" y="111.9" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#1E3A5F">58.2%</text>
+<line x1="48.0" y1="194" x2="48.0" y2="198" stroke="#9AA5B1" stroke-width="1"/>
+<text x="48.0" y="209" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#3E4C59">2000/01</text>
+<line x1="138.0" y1="194" x2="138.0" y2="198" stroke="#9AA5B1" stroke-width="1"/>
+<text x="138.0" y="209" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#3E4C59">2005/06</text>
+<line x1="228.0" y1="194" x2="228.0" y2="198" stroke="#9AA5B1" stroke-width="1"/>
+<text x="228.0" y="209" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#3E4C59">2010/11</text>
+<line x1="318.0" y1="194" x2="318.0" y2="198" stroke="#9AA5B1" stroke-width="1"/>
+<text x="318.0" y="209" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#3E4C59">2015/16</text>
+<line x1="390.0" y1="194" x2="390.0" y2="198" stroke="#9AA5B1" stroke-width="1"/>
+<text x="390.0" y="209" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#3E4C59">2019/20</text>
+<line x1="462.0" y1="194" x2="462.0" y2="198" stroke="#9AA5B1" stroke-width="1"/>
+<text x="462.0" y="209" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#3E4C59">2023/24</text>
+<line x1="548" y1="179.2" x2="804" y2="179.2" stroke="#ECEFF3" stroke-width="1"/>
+<text x="542" y="182.7" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#52606D">50%</text>
+<line x1="548" y1="142.2" x2="804" y2="142.2" stroke="#ECEFF3" stroke-width="1"/>
+<text x="542" y="145.7" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#52606D">55%</text>
+<line x1="548" y1="105.2" x2="804" y2="105.2" stroke="#ECEFF3" stroke-width="1"/>
+<text x="542" y="108.7" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#52606D">60%</text>
+<line x1="548" y1="68.2" x2="804" y2="68.2" stroke="#ECEFF3" stroke-width="1"/>
+<text x="542" y="71.7" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#52606D">65%</text>
+<line x1="548" y1="194" x2="804" y2="194" stroke="#CBD2D9" stroke-width="1"/>
+<line x1="548.0" y1="194" x2="548.0" y2="198" stroke="#9AA5B1" stroke-width="1"/>
+<text x="548.0" y="209" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#3E4C59">2019/20</text>
+<line x1="612.0" y1="194" x2="612.0" y2="198" stroke="#9AA5B1" stroke-width="1"/>
+<text x="612.0" y="209" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#3E4C59">2020/21</text>
+<line x1="676.0" y1="194" x2="676.0" y2="198" stroke="#9AA5B1" stroke-width="1"/>
+<text x="676.0" y="209" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#3E4C59">2021/22</text>
+<line x1="740.0" y1="194" x2="740.0" y2="198" stroke="#9AA5B1" stroke-width="1"/>
+<text x="740.0" y="209" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#3E4C59">2022/23</text>
+<line x1="804.0" y1="194" x2="804.0" y2="198" stroke="#9AA5B1" stroke-width="1"/>
+<text x="804.0" y="209" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#3E4C59">2023/24</text>
+<polyline fill="none" stroke="#0F766E" stroke-width="2.4" points="548.0,125.5 612.0,92.4 676.0,88.1 740.0,81.7 804.0,72.5"/>
+<polyline fill="none" stroke="#1E3A5F" stroke-width="2.6" points="548.0,154.6 612.0,134.2 676.0,143.7 740.0,125.8 804.0,118.9"/>
+<rect x="545.0" y="122.5" width="6" height="6" fill="#0F766E"/>
+<circle cx="548.0" cy="154.6" r="3.4" fill="#1E3A5F"/>
+<rect x="609.0" y="89.4" width="6" height="6" fill="#0F766E"/>
+<circle cx="612.0" cy="134.2" r="3.4" fill="#1E3A5F"/>
+<rect x="673.0" y="85.1" width="6" height="6" fill="#0F766E"/>
+<circle cx="676.0" cy="143.7" r="3.4" fill="#1E3A5F"/>
+<rect x="737.0" y="78.7" width="6" height="6" fill="#0F766E"/>
+<circle cx="740.0" cy="125.8" r="3.4" fill="#1E3A5F"/>
+<rect x="801.0" y="69.5" width="6" height="6" fill="#0F766E"/>
+<circle cx="804.0" cy="118.9" r="3.4" fill="#1E3A5F"/>
+<text x="552.0" y="113.5" text-anchor="start" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.8" font-weight="600" fill="#0F766E">57.26%</text>
+<text x="550.0" y="169.6" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.8" font-weight="700" fill="#1E3A5F">53.32%</text>
+<text x="812" y="67.5" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" font-weight="700" fill="#0F766E">4 CCSS peers: 64.41%</text>
+<text x="812" y="79.5" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#0F766E">Share +7.16 pp</text>
+<text x="812" y="90.5" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#0F766E">Remand −9.0%</text>
+<text x="812" y="114.9" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" font-weight="700" fill="#1E3A5F">Ontario: 58.15%</text>
+<text x="812" y="126.9" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#1E3A5F">Share +4.83 pp</text>
+<text x="812" y="137.9" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#1E3A5F">Remand −1.4%</text>
+<text x="12" y="234" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#52606D">Source: Adapted from Statistics Canada, Table 35-10-0014-01. Peers exclude PEI (2022/2023 CCSS break), ICSS (NL, NB), ACS (QC, MB, YT, NT, NU) and published aggregate.</text>
+</svg>

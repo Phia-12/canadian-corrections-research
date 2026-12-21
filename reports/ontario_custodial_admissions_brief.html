@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How did the composition of adult custodial admissions change in Ontario? — Evidence Brief</title>
+  <style>
+    :root {
+      --navy: #1E3A5F;
+      --teal: #0F766E;
+      --amber: #B45309;
+      --ink: #1F2933;
+      --muted: #52606D;
+      --border: #D9E2EC;
+      --tint: #F4F7FA;
+      --bg: #FFFFFF;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      max-width: 100%;
+      overflow-x: clip;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      line-height: 1.45;
+    }
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--navy);
+      color: #ffffff;
+      padding: 8px 14px;
+      z-index: 100;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .skip-link:focus {
+      left: 12px;
+      top: 12px;
+      outline: 3px solid var(--amber);
+    }
+    a { color: var(--navy); }
+    a:focus-visible, button:focus-visible, [tabindex]:focus-visible {
+      outline: 2.5px solid var(--amber);
+      outline-offset: 2px;
+    }
+    .brief-shell {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 20px 24px 28px;
+    }
+    .eyebrow, h1, h2, h3, p, .short-answer, .card, .question-box, footer {
+      overflow-wrap: break-word;
+    }
+    .sub-pct {
+      font-size: 0.92em;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-weight: 700;
+      border-top: 3px solid var(--navy);
+      padding-top: 8px;
+      margin-bottom: 6px;
+    }
+    h1 {
+      font-size: 24px;
+      line-height: 1.2;
+      margin: 0 0 10px;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+    }
+    h2 {
+      font-size: 15px;
+      line-height: 1.25;
+      margin: 14px 0 6px;
+      color: var(--navy);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 3px;
+    }
+    h3 {
+      font-size: 13px;
+      line-height: 1.3;
+      margin: 0 0 4px;
+      color: var(--ink);
+    }
+    p { margin: 0 0 8px; }
+    .short-answer {
+      background: var(--tint);
+      border-left: 4px solid var(--navy);
+      padding: 10px 14px;
+      margin: 0 0 12px;
+    }
+    .short-answer strong { color: var(--navy); }
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin: 0 0 12px;
+    }
+    .kpi {
+      border: 1px solid var(--border);
+      padding: 8px 10px;
+      background: #ffffff;
+    }
+    .kpi-label {
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .kpi-value {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--navy);
+      font-variant-numeric: tabular-nums;
+      margin: 2px 0;
+    }
+    .kpi-note {
+      font-size: 11px;
+      color: var(--muted);
+      line-height: 1.3;
+    }
+    .controls-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 10px;
+      padding: 8px 10px;
+      border: 1px solid var(--border);
+      background: #FAFBFD;
+      font-size: 12px;
+    }
+    .controls-bar button {
+      border: 1px solid var(--navy);
+      background: #ffffff;
+      color: var(--navy);
+      padding: 4px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      border-radius: 3px;
+    }
+    .controls-bar button[aria-pressed="true"] {
+      background: var(--navy);
+      color: #ffffff;
+    }
+    figure {
+      margin: 0 0 12px;
+      border: 1px solid var(--border);
+      padding: 6px;
+      background: #ffffff;
+    }
+    figcaption {
+      font-size: 11px;
+      color: var(--muted);
+      padding: 4px 6px 2px;
+    }
+    .table-wrap {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin: 6px 0 10px;
+      border: 1px solid var(--border);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 11px;
+      font-variant-numeric: tabular-nums;
+    }
+    th, td {
+      padding: 4px 5px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+    thead th {
+      background: var(--tint);
+      color: var(--ink);
+      font-weight: 700;
+      border-bottom: 1.5px solid var(--navy);
+      white-space: nowrap;
+    }
+    .num { text-align: right; white-space: nowrap; }
+    .strong { font-weight: 700; }
+    .sep-col { border-left: 2px solid var(--navy); background: #FAFBFD; }
+    tr.summary-row td, tr.summary-row th {
+      background: #F0F5FA;
+      font-weight: 600;
+      border-top: 1.5px solid var(--navy);
+    }
+    tr.sensitivity-row td, tr.sensitivity-row th {
+      background: #FFFBF2;
+      font-weight: 600;
+    }
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin: 6px 0 10px;
+    }
+    .card {
+      border: 1px solid var(--border);
+      padding: 9px 11px;
+      background: #ffffff;
+    }
+    .card ul {
+      margin: 4px 0 0 16px;
+      padding: 0;
+    }
+    .card li { margin-bottom: 4px; }
+    .question-box {
+      border: 1.5px solid var(--teal);
+      background: #F2FAF9;
+      padding: 9px 12px;
+      margin: 8px 0 10px;
+    }
+    .question-box strong { color: var(--teal); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 8px;
+      margin-top: 10px;
+      font-size: 11px;
+      color: var(--muted);
+    }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+    }
+    .page-two { margin-top: 18px; }
+    @media (max-width: 720px) {
+      .brief-shell { padding: 14px 14px 20px; }
+      h1 { font-size: 20px; }
+      .kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .two-col { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 520px) {
+      .kpi-strip { grid-template-columns: 1fr; }
+    }
+    @page {
+      size: letter;
+      margin: 0.42in 0.48in;
+    }
+    @media print {
+      html, body {
+        font-size: 10pt;
+        line-height: 1.32;
+        background: #ffffff !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .brief-shell {
+        max-width: none;
+        padding: 0;
+        margin: 0;
+      }
+      .screen-only { display: none !important; }
+      .eyebrow { font-size: 7.5pt; padding-top: 5px; margin-bottom: 4px; }
+      h1 { font-size: 16pt; margin-bottom: 6px; }
+      h2 { font-size: 10.5pt; margin: 8px 0 4px; padding-bottom: 2px; }
+      h3 { font-size: 9.2pt; margin: 0 0 3px; }
+      p { margin: 0 0 5px; font-size: 8.8pt; }
+      .short-answer { padding: 6px 10px; margin-bottom: 8px; }
+      .kpi-strip { gap: 6px; margin-bottom: 8px; }
+      .kpi { padding: 5px 7px; }
+      .kpi-label { font-size: 7pt; }
+      .kpi-value { font-size: 12.5pt; margin: 1px 0; }
+      .kpi-note { font-size: 7.3pt; }
+      figure { margin: 0 0 8px; padding: 3px; break-inside: avoid; }
+      figcaption { font-size: 7.5pt; padding: 2px 4px 1px; }
+      .table-wrap { overflow: visible; margin: 4px 0 6px; break-inside: avoid; }
+      table { font-size: 7.3pt; }
+      th, td { padding: 2.5px 3.5px; }
+      .page-two {
+        page-break-before: always;
+        break-before: page;
+        margin-top: 0;
+      }
+      .two-col { gap: 9px; margin: 5px 0 7px; break-inside: avoid; }
+      .card { padding: 6px 8px; font-size: 8.4pt; }
+      .card li { margin-bottom: 2.5px; }
+      .question-box { padding: 6px 9px; margin: 6px 0 7px; font-size: 8.5pt; break-inside: avoid; }
+      footer { font-size: 7.4pt; padding-top: 5px; margin-top: 6px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="brief-shell">
+    <header>
+      <div class="eyebrow">Evidence Brief &middot; Adult Correctional Admissions &middot; Ontario (2019/2020–2023/2024)</div>
+      <h1>How did the composition of adult custodial admissions change in Ontario?</h1>
+    </header>
+
+    <main id="main-content">
+      <section class="page-one" aria-label="Headline finding, paired chart, and annual breakdown">
+        <div class="short-answer">
+          <strong>Short answer:</strong> In 2023/2024, Ontario recorded <strong>42,045</strong> remand admissions out of <strong>72,299</strong> total custodial admissions, a remand share of <strong>58.15%</strong>—up <strong>+4.83 percentage points</strong> from <strong>53.32%</strong> in 2019/2020. Yet the number of remand admissions <strong>fell by 584 (−1.37%)</strong> over the same period. Remand counts and remand share moved in opposite directions because non-remand admissions contracted far more sharply: sentenced admissions dropped by <strong>5,251 (−29.46%)</strong> and other custodial statuses fell by <strong>1,810 (−9.29%)</strong>, shrinking the custodial denominator by <strong>7,645 (−9.56%)</strong>.
+        </div>
+
+        <div class="controls-bar screen-only" role="region" aria-label="Interactive baseline comparison">
+          <span><strong>Compare baseline in summary cards:</strong></span>
+          <button type="button" id="btn-base-2019" aria-pressed="true">Primary baseline: 2019/2020→2023/2024</button>
+          <button type="button" id="btn-base-2020" aria-pressed="false">Sensitivity baseline: 2020/2021→2023/2024</button>
+          <span id="baseline-status" aria-live="polite" style="color:var(--muted);">Showing pre-pandemic CCSS baseline (2019/2020).</span>
+        </div>
+
+        <div class="kpi-strip" aria-label="Headline figures">
+          <div class="kpi">
+            <div class="kpi-label">Remand admissions (2023/2024)</div>
+            <div class="kpi-value" id="kpi-remand">42,045</div>
+            <div class="kpi-note" id="kpi-remand-note">−584 (−1.37%) vs 2019/2020</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-label">Total custodial admissions</div>
+            <div class="kpi-value" id="kpi-custody">72,299</div>
+            <div class="kpi-note" id="kpi-custody-note">−7,645 (−9.56%) vs 2019/2020</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-label">Published remand share</div>
+            <div class="kpi-value" id="kpi-share">58.15%</div>
+            <div class="kpi-note" id="kpi-share-note">+4.83 pp vs 53.32% (Remand ÷ Total custody)</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-label">Sentenced admissions</div>
+            <div class="kpi-value" id="kpi-sentenced">12,571</div>
+            <div class="kpi-note" id="kpi-sentenced-note">−5,251 (−29.46%) vs 2019/2020</div>
+          </div>
+        </div>
+
+        <figure>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 358" role="img" aria-labelledby="fig1-title fig1-desc" style="width:100%;height:auto;display:block;background:#ffffff;">
+<title id="fig1-title">Ontario adult custodial admission counts and remand share, 2019/2020 to 2023/2024</title>
+<desc id="fig1-desc">Paired line charts comparing Ontario annual custodial admission counts (left) and remand share percentages (right) from 2019/2020 to 2023/2024. Remand counts fell by 584 (−1.37%) from 42,629 to 42,045 while total custodial admissions fell by 7,645 (−9.56%) from 79,944 to 72,299, lifting remand share by 4.83 percentage points from 53.32% to 58.15%.</desc>
+<rect x="0" y="0" width="940" height="358" fill="#ffffff"/>
+<text x="14" y="22" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#1F2933">A. Annual custodial admission counts (events)</text>
+<text x="14" y="38" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="10.5" fill="#52606D">Unit: admission events per fiscal year (April 1–March 31)</text>
+<text x="490" y="22" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#1F2933">B. Remand share of custodial admissions (%)</text>
+<text x="490" y="38" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="10.5" fill="#52606D">Vertical scale starts at 45% to show compositional shifts clearly</text>
+<line x1="478" y1="14" x2="478" y2="322" stroke="#E4E7EB" stroke-width="1"/>
+<line x1="56" y1="286.0" x2="368" y2="286.0" stroke="#CBD2D9" stroke-width="1"/>
+<text x="48" y="289.5" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="10" fill="#52606D">0</text>
+<line x1="56" y1="232.4" x2="368" y2="232.4" stroke="#ECEFF3" stroke-width="1"/>
+<text x="48" y="235.9" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="10" fill="#52606D">20k</text>
+<line x1="56" y1="178.7" x2="368" y2="178.7" stroke="#ECEFF3" stroke-width="1"/>
+<text x="48" y="182.2" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="10" fill="#52606D">40k</text>
+<line x1="56" y1="125.1" x2="368" y2="125.1" stroke="#ECEFF3" stroke-width="1"/>
+<text x="48" y="128.6" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="10" fill="#52606D">60k</text>
+<line x1="56" y1="71.4" x2="368" y2="71.4" stroke="#ECEFF3" stroke-width="1"/>
+<text x="48" y="74.9" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="10" fill="#52606D">80k</text>
+<line x1="56.0" y1="286" x2="56.0" y2="290" stroke="#9AA5B1" stroke-width="1"/>
+<text x="56.0" y="304" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#3E4C59">2019/2020</text>
+<line x1="134.0" y1="286" x2="134.0" y2="290" stroke="#9AA5B1" stroke-width="1"/>
+<text x="134.0" y="304" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#3E4C59">2020/2021</text>
+<line x1="212.0" y1="286" x2="212.0" y2="290" stroke="#9AA5B1" stroke-width="1"/>
+<text x="212.0" y="304" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#3E4C59">2021/2022</text>
+<line x1="290.0" y1="286" x2="290.0" y2="290" stroke="#9AA5B1" stroke-width="1"/>
+<text x="290.0" y="304" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#3E4C59">2022/2023</text>
+<line x1="368.0" y1="286" x2="368.0" y2="290" stroke="#9AA5B1" stroke-width="1"/>
+<text x="368.0" y="304" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#3E4C59">2023/2024</text>
+<polyline fill="none" stroke="#64748B" stroke-width="2" stroke-dasharray="5,3" points="56.0,71.6 134.0,140.9 212.0,136.7 290.0,120.7 368.0,92.1"/>
+<polyline fill="none" stroke="#1E3A5F" stroke-width="2.8" points="56.0,171.7 134.0,204.6 212.0,204.2 290.0,191.4 368.0,173.2"/>
+<polyline fill="none" stroke="#B45309" stroke-width="2" points="56.0,233.7 134.0,246.5 212.0,245.2 290.0,243.8 368.0,238.6"/>
+<polyline fill="none" stroke="#0F766E" stroke-width="2" points="56.0,238.2 134.0,261.8 212.0,259.3 290.0,257.5 368.0,252.3"/>
+<circle cx="56.0" cy="71.6" r="3.2" fill="#ffffff" stroke="#64748B" stroke-width="1.8"/>
+<circle cx="56.0" cy="171.7" r="3.8" fill="#1E3A5F"/>
+<rect x="53.0" y="230.7" width="6" height="6" fill="#B45309"/>
+<circle cx="56.0" cy="238.2" r="3.2" fill="#ffffff" stroke="#0F766E" stroke-width="1.8"/>
+<circle cx="134.0" cy="140.9" r="3.2" fill="#ffffff" stroke="#64748B" stroke-width="1.8"/>
+<circle cx="134.0" cy="204.6" r="3.8" fill="#1E3A5F"/>
+<rect x="131.0" y="243.5" width="6" height="6" fill="#B45309"/>
+<circle cx="134.0" cy="261.8" r="3.2" fill="#ffffff" stroke="#0F766E" stroke-width="1.8"/>
+<circle cx="212.0" cy="136.7" r="3.2" fill="#ffffff" stroke="#64748B" stroke-width="1.8"/>
+<circle cx="212.0" cy="204.2" r="3.8" fill="#1E3A5F"/>
+<rect x="209.0" y="242.2" width="6" height="6" fill="#B45309"/>
+<circle cx="212.0" cy="259.3" r="3.2" fill="#ffffff" stroke="#0F766E" stroke-width="1.8"/>
+<circle cx="290.0" cy="120.7" r="3.2" fill="#ffffff" stroke="#64748B" stroke-width="1.8"/>
+<circle cx="290.0" cy="191.4" r="3.8" fill="#1E3A5F"/>
+<rect x="287.0" y="240.8" width="6" height="6" fill="#B45309"/>
+<circle cx="290.0" cy="257.5" r="3.2" fill="#ffffff" stroke="#0F766E" stroke-width="1.8"/>
+<circle cx="368.0" cy="92.1" r="3.2" fill="#ffffff" stroke="#64748B" stroke-width="1.8"/>
+<circle cx="368.0" cy="173.2" r="3.8" fill="#1E3A5F"/>
+<rect x="365.0" y="235.6" width="6" height="6" fill="#B45309"/>
+<circle cx="368.0" cy="252.3" r="3.2" fill="#ffffff" stroke="#0F766E" stroke-width="1.8"/>
+<text x="60.0" y="63.6" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" font-weight="600" fill="#475569">79,944</text>
+<text x="60.0" y="163.7" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" font-weight="700" fill="#1E3A5F">42,629</text>
+<text x="60.0" y="225.7" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" fill="#B45309">19,493</text>
+<text x="54.0" y="254.2" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" fill="#0F766E">17,822</text>
+<text x="134.0" y="156.9" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" fill="#475569">54,087</text>
+<text x="134.0" y="195.6" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" font-weight="600" fill="#1E3A5F">30,331</text>
+<text x="134.0" y="276.8" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" fill="#0F766E">9,020</text>
+<text x="375.0" y="91.1" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" font-weight="600" fill="#475569">Total custody</text>
+<text x="375.0" y="102.6" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" fill="#475569">72,299 (−9.6%)</text>
+<text x="375.0" y="172.2" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" font-weight="700" fill="#1E3A5F">Remand</text>
+<text x="375.0" y="183.7" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" fill="#1E3A5F">42,045 (−1.4%)</text>
+<text x="375.0" y="233.6" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" font-weight="600" fill="#B45309">Other custodial</text>
+<text x="375.0" y="245.1" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" fill="#B45309">17,683 (−9.3%)</text>
+<text x="375.0" y="258.3" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" font-weight="600" fill="#0F766E">Sentenced</text>
+<text x="375.0" y="269.8" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" fill="#0F766E">12,571 (−29.5%)</text>
+<line x1="532" y1="286.0" x2="818" y2="286.0" stroke="#CBD2D9" stroke-width="1"/>
+<text x="524" y="289.5" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="10" fill="#52606D">45%</text>
+<line x1="532" y1="255.2" x2="818" y2="255.2" stroke="#ECEFF3" stroke-width="1"/>
+<text x="524" y="258.7" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="10" fill="#52606D">50%</text>
+<line x1="532" y1="224.4" x2="818" y2="224.4" stroke="#ECEFF3" stroke-width="1"/>
+<text x="524" y="227.9" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="10" fill="#52606D">55%</text>
+<line x1="532" y1="193.6" x2="818" y2="193.6" stroke="#ECEFF3" stroke-width="1"/>
+<text x="524" y="197.1" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="10" fill="#52606D">60%</text>
+<line x1="532" y1="162.8" x2="818" y2="162.8" stroke="#ECEFF3" stroke-width="1"/>
+<text x="524" y="166.3" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="10" fill="#52606D">65%</text>
+<line x1="532" y1="131.9" x2="818" y2="131.9" stroke="#ECEFF3" stroke-width="1"/>
+<text x="524" y="135.4" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="10" fill="#52606D">70%</text>
+<line x1="532" y1="101.1" x2="818" y2="101.1" stroke="#ECEFF3" stroke-width="1"/>
+<text x="524" y="104.6" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="10" fill="#52606D">75%</text>
+<line x1="532" y1="70.3" x2="818" y2="70.3" stroke="#ECEFF3" stroke-width="1"/>
+<text x="524" y="73.8" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="10" fill="#52606D">80%</text>
+<line x1="532.0" y1="286" x2="532.0" y2="290" stroke="#9AA5B1" stroke-width="1"/>
+<text x="532.0" y="304" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#3E4C59">2019/2020</text>
+<line x1="603.5" y1="286" x2="603.5" y2="290" stroke="#9AA5B1" stroke-width="1"/>
+<text x="603.5" y="304" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#3E4C59">2020/2021</text>
+<line x1="675.0" y1="286" x2="675.0" y2="290" stroke="#9AA5B1" stroke-width="1"/>
+<text x="675.0" y="304" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#3E4C59">2021/2022</text>
+<line x1="746.5" y1="286" x2="746.5" y2="290" stroke="#9AA5B1" stroke-width="1"/>
+<text x="746.5" y="304" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#3E4C59">2022/2023</text>
+<line x1="818.0" y1="286" x2="818.0" y2="290" stroke="#9AA5B1" stroke-width="1"/>
+<text x="818.0" y="304" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#3E4C59">2023/2024</text>
+<polyline fill="none" stroke="#64748B" stroke-width="2" stroke-dasharray="5,3" points="532.0,128.8 603.5,88.3 675.0,98.7 746.5,89.8 818.0,88.9"/>
+<polyline fill="none" stroke="#1E3A5F" stroke-width="2.8" points="532.0,234.7 603.5,217.7 675.0,225.6 746.5,210.7 818.0,204.9"/>
+<circle cx="532.0" cy="128.8" r="3.2" fill="#ffffff" stroke="#64748B" stroke-width="1.8"/>
+<circle cx="532.0" cy="234.7" r="3.8" fill="#1E3A5F"/>
+<text x="534.0" y="249.7" text-anchor="start" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" font-weight="700" fill="#1E3A5F">53.32%</text>
+<text x="534.0" y="143.8" text-anchor="start" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" fill="#475569">70.52%</text>
+<circle cx="603.5" cy="88.3" r="3.2" fill="#ffffff" stroke="#64748B" stroke-width="1.8"/>
+<circle cx="603.5" cy="217.7" r="3.8" fill="#1E3A5F"/>
+<text x="603.5" y="207.7" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" font-weight="700" fill="#1E3A5F">56.08%</text>
+<text x="603.5" y="78.3" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" fill="#475569">77.08%</text>
+<circle cx="675.0" cy="98.7" r="3.2" fill="#ffffff" stroke="#64748B" stroke-width="1.8"/>
+<circle cx="675.0" cy="225.6" r="3.8" fill="#1E3A5F"/>
+<text x="675.0" y="240.6" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" font-weight="700" fill="#1E3A5F">54.80%</text>
+<text x="675.0" y="113.7" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" fill="#475569">75.40%</text>
+<circle cx="746.5" cy="89.8" r="3.2" fill="#ffffff" stroke="#64748B" stroke-width="1.8"/>
+<circle cx="746.5" cy="210.7" r="3.8" fill="#1E3A5F"/>
+<text x="746.5" y="200.7" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" font-weight="700" fill="#1E3A5F">57.21%</text>
+<text x="746.5" y="79.8" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" fill="#475569">76.84%</text>
+<circle cx="818.0" cy="88.9" r="3.2" fill="#ffffff" stroke="#64748B" stroke-width="1.8"/>
+<circle cx="818.0" cy="204.9" r="3.8" fill="#1E3A5F"/>
+<text x="816.0" y="193.9" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" font-weight="700" fill="#1E3A5F">58.15%</text>
+<text x="816.0" y="78.9" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" fill="#475569">76.98%</text>
+<text x="826" y="82.9" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" font-weight="600" fill="#475569">Diagnostic share</text>
+<text x="826" y="94.4" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.6" fill="#475569">Remand ÷ (Rem + Sent)</text>
+<text x="826" y="105.9" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" font-weight="600" fill="#475569">+6.46 pp</text>
+<text x="826" y="198.9" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" font-weight="700" fill="#1E3A5F">Published share</text>
+<text x="826" y="210.4" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.6" fill="#1E3A5F">Remand ÷ Total custody</text>
+<text x="826" y="221.9" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" font-weight="700" fill="#1E3A5F">+4.83 pp</text>
+<text x="14" y="344" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" fill="#52606D">Source: Adapted from Statistics Canada, Table 35-10-0014-01 (Ontario, 2019/2020–2023/2024). Independent calculations. Total community admissions (32,704 in 2023/2024) are excluded.</text>
+</svg>
+          <figcaption><strong>Figure 1.</strong> Ontario adult custodial admission counts (Panel A) and remand shares (Panel B), 2019/2020–2023/2024. The dashed diagnostic series in Panel B excludes <em>Other custodial statuses</em> from the denominator and answers a narrower question (remand share among remand and sentenced entries only). Complete underlying values appear in Table 1.</figcaption>
+        </figure>
+
+        <h2>Table 1. Ontario adult custodial admissions and remand share, 2019/2020–2023/2024</h2>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Table 1: Ontario annual custodial admissions and separate community admissions">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Fiscal year</th>
+                <th scope="col" class="num">Remand</th>
+                <th scope="col" class="num">Sentenced</th>
+                <th scope="col" class="num">Other custodial</th>
+                <th scope="col" class="num">Total custody</th>
+                <th scope="col" class="num">Remand share</th>
+                <th scope="col" class="num">Excl. other*</th>
+                <th scope="col" class="num">Remand YoY</th>
+                <th scope="col" class="num">Share YoY</th>
+                <th scope="col" class="num">Residual</th>
+                <th scope="col" class="num sep-col">Community&dagger;</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+              <th scope="row">2019/2020</th>
+              <td class="num">42,629</td>
+              <td class="num">17,822</td>
+              <td class="num">19,493</td>
+              <td class="num strong">79,944</td>
+              <td class="num strong">53.32%</td>
+              <td class="num">70.52%</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">0</td>
+              <td class="num sep-col">29,409</td>
+            </tr><tr>
+              <th scope="row">2020/2021</th>
+              <td class="num">30,331</td>
+              <td class="num">9,020</td>
+              <td class="num">14,736</td>
+              <td class="num strong">54,087</td>
+              <td class="num strong">56.08%</td>
+              <td class="num">77.08%</td>
+              <td class="num">−12,298</td>
+              <td class="num">+2.75 pp</td>
+              <td class="num">0</td>
+              <td class="num sep-col">19,362</td>
+            </tr><tr>
+              <th scope="row">2021/2022</th>
+              <td class="num">30,508</td>
+              <td class="num">9,955</td>
+              <td class="num">15,209</td>
+              <td class="num strong">55,672</td>
+              <td class="num strong">54.80%</td>
+              <td class="num">75.40%</td>
+              <td class="num">+177</td>
+              <td class="num">−1.28 pp</td>
+              <td class="num">0</td>
+              <td class="num sep-col">28,219</td>
+            </tr><tr>
+              <th scope="row">2022/2023</th>
+              <td class="num">35,258</td>
+              <td class="num">10,625</td>
+              <td class="num">15,741</td>
+              <td class="num strong">61,624</td>
+              <td class="num strong">57.21%</td>
+              <td class="num">76.84%</td>
+              <td class="num">+4,750</td>
+              <td class="num">+2.42 pp</td>
+              <td class="num">0</td>
+              <td class="num sep-col">29,700</td>
+            </tr><tr>
+              <th scope="row">2023/2024</th>
+              <td class="num">42,045</td>
+              <td class="num">12,571</td>
+              <td class="num">17,683</td>
+              <td class="num strong">72,299</td>
+              <td class="num strong">58.15%</td>
+              <td class="num">76.98%</td>
+              <td class="num">+6,787</td>
+              <td class="num">+0.94 pp</td>
+              <td class="num">0</td>
+              <td class="num sep-col">32,704</td>
+            </tr><tr class="summary-row">
+          <th scope="row">Change 2019/2020→2023/2024</th>
+          <td class="num">−584<br><span class="sub-pct">(−1.4%)</span></td>
+          <td class="num">−5,251<br><span class="sub-pct">(−29.5%)</span></td>
+          <td class="num">−1,810<br><span class="sub-pct">(−9.3%)</span></td>
+          <td class="num strong">−7,645<br><span class="sub-pct">(−9.6%)</span></td>
+          <td class="num strong">+4.83 pp</td>
+          <td class="num">+6.46 pp</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">0</td>
+          <td class="num sep-col">+3,295<br><span class="sub-pct">(+11.2%)</span></td>
+        </tr><tr class="sensitivity-row">
+          <th scope="row">Sensitivity 2020/2021→2023/2024</th>
+          <td class="num">+11,714<br><span class="sub-pct">(+38.6%)</span></td>
+          <td class="num">+3,551<br><span class="sub-pct">(+39.4%)</span></td>
+          <td class="num">+2,947<br><span class="sub-pct">(+20.0%)</span></td>
+          <td class="num strong">+18,212<br><span class="sub-pct">(+33.7%)</span></td>
+          <td class="num strong">+2.08 pp</td>
+          <td class="num">−0.10 pp</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">0</td>
+          <td class="num sep-col">+13,342<br><span class="sub-pct">(+68.9%)</span></td>
+        </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:10.5px;color:var(--muted);margin-bottom:0;">
+          <em>Notes:</em> Units are admission events per fiscal year (April 1–March 31). Shares are computed at full floating-point precision before rounding to two decimal places; <code>Residual = Total custody − Remand − Sentenced − Other custodial statuses</code> (zero in every Ontario year). *Diagnostic share = <code>100 × Remand / (Remand + Sentenced)</code>, answering a distinct question excluding temporary detentions, lock-ups, parole and immigration holds. &dagger;<code>Total community admissions</code> (probation, conditional sentences, and other community programmes) are shown strictly separately and are never added to custodial admissions.
+        </p>
+      </section>
+
+      <section class="page-two" aria-label="Mechanics, sensitivity, context, workload implications, and limitations">
+        <h2>Why counts and shares diverged—and how baseline and denominator choices matter</h2>
+        <div class="two-col">
+          <div class="card">
+            <h3>Denominator mechanics and consecutive-year reversals</h3>
+            <p>A percentage share rises whenever its numerator falls more slowly—or grows faster—than its denominator. Between 2019/2020 and 2023/2024, Ontario’s remand admissions declined by 1.37%, whereas total custodial admissions fell nearly seven times faster (−9.56%), driven primarily by a 29.46% drop in sentenced admissions.</p>
+            <p style="margin-bottom:0;">Opposite-sign shifts also occurred across consecutive years: in 2020/2021 (pandemic onset), remand fell by <strong>12,298 (−28.85%)</strong> while remand share <strong>rose +2.75 pp</strong> (to 56.08%) because sentenced entries nearly halved (−49.39%). In 2021/2022, remand edged <strong>up +177 (+0.58%)</strong> while share <strong>fell −1.28 pp</strong> (to 54.80%) as sentenced (+10.37%) and other custodial (+3.21%) admissions rebounded faster.</p>
+          </div>
+          <div class="card">
+            <h3>Sensitivity: 2020/2021 baseline and alternative denominator</h3>
+            <ul>
+              <li><strong>Baseline shift (2020/2021→2023/2024):</strong> Starting from the pandemic trough reverses the remand count direction from <strong>−584 (−1.37%)</strong> to <strong>+11,714 (+38.62%)</strong> and narrows the share gain to <strong>+2.08 pp</strong> (56.08%→58.15%). Counts and share move in the same upward direction because the baseline captures pandemic recovery rather than net change from pre-pandemic levels.</li>
+              <li><strong>Excluding <em>Other custodial statuses</em>:</strong> Remand’s share of <code>Remand + Sentenced</code> rose <strong>+6.46 pp</strong> (70.52%→76.98%) from 2019/2020, but was essentially flat (<strong>−0.10 pp</strong>, 77.08%→76.98%) from 2020/2021 because remand (+38.6%) and sentenced (+39.4%) rebounded at almost identical rates while other custody grew more slowly (+20.0%).</li>
+            </ul>
+          </div>
+        </div>
+
+        <figure>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 245" role="img" aria-labelledby="fig2-title fig2-desc" style="width:100%;height:auto;display:block;background:#ffffff;">
+<title id="fig2-title">Ontario historical survey breaks (2000/2001–2023/2024) and balanced 4-province CCSS peer comparison (2019/2020–2023/2024)</title>
+<desc id="fig2-desc">Left panel plots Ontario remand share across three disconnected survey regimes: ACS (2000/2001–2002/2003), ICSS (2003/2004–2018/2019), and CCSS (2019/2020–2023/2024), marking the Note 9 break at 2019/2020. Right panel compares Ontario remand share (53.32% to 58.15%, +4.83 pp) with the balanced four-province CCSS peer group (Alberta, British Columbia, Nova Scotia, Saskatchewan: 57.26% to 64.41%, +7.16 pp).</desc>
+<rect x="0" y="0" width="940" height="245" fill="#ffffff"/>
+<text x="12" y="18" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#1F2933">A. Ontario historical context: disconnected survey regimes</text>
+<text x="12" y="33" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#52606D">Remand share (%) — do not link trends across the 2019/2020 Note 9 break</text>
+<text x="506" y="18" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#1F2933">B. Ontario vs 4 continuous-CCSS peers (AB, BC, NS, SK)</text>
+<text x="506" y="33" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#52606D">Ratio of summed counts; published national aggregate kept separate</text>
+<line x1="492" y1="10" x2="492" y2="218" stroke="#E4E7EB" stroke-width="1"/>
+<line x1="48" y1="179.2" x2="462" y2="179.2" stroke="#ECEFF3" stroke-width="1"/>
+<text x="42" y="182.7" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#52606D">50%</text>
+<line x1="48" y1="142.2" x2="462" y2="142.2" stroke="#ECEFF3" stroke-width="1"/>
+<text x="42" y="145.7" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#52606D">55%</text>
+<line x1="48" y1="105.2" x2="462" y2="105.2" stroke="#ECEFF3" stroke-width="1"/>
+<text x="42" y="108.7" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#52606D">60%</text>
+<line x1="48" y1="68.2" x2="462" y2="68.2" stroke="#ECEFF3" stroke-width="1"/>
+<text x="42" y="71.7" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#52606D">65%</text>
+<line x1="48" y1="194" x2="462" y2="194" stroke="#CBD2D9" stroke-width="1"/>
+<rect x="381.0" y="46" width="81.0" height="148" fill="#F4F7FA"/>
+<line x1="93.0" y1="46" x2="93.0" y2="194" stroke="#9AA5B1" stroke-width="1.2" stroke-dasharray="3,3"/>
+<line x1="381.0" y1="46" x2="381.0" y2="194" stroke="#B45309" stroke-width="1.6" stroke-dasharray="4,3"/>
+<text x="96.0" y="57" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#52606D">ICSS (2003/04)</text>
+<text x="377.0" y="57" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#B45309">Note 9 break</text>
+<text x="385.0" y="57" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#1E3A5F">CCSS</text>
+<polyline fill="none" stroke="#94A3B8" stroke-width="1.8" points="48.0,102.4 66.0,92.3 84.0,92.3"/>
+<polyline fill="none" stroke="#64748B" stroke-width="2.0" points="102.0,89.8 120.0,85.1 138.0,77.3 156.0,72.6 174.0,78.3 192.0,82.8 210.0,83.5 228.0,93.7 246.0,104.1 264.0,107.3 282.0,106.0 300.0,96.7 318.0,88.7 336.0,84.3 354.0,82.4 372.0,79.6"/>
+<polyline fill="none" stroke="#1E3A5F" stroke-width="2.6" points="390.0,154.6 408.0,134.2 426.0,143.7 444.0,125.8 462.0,118.9"/>
+<circle cx="390.0" cy="154.6" r="3" fill="#1E3A5F"/>
+<circle cx="408.0" cy="134.2" r="3" fill="#1E3A5F"/>
+<circle cx="426.0" cy="143.7" r="3" fill="#1E3A5F"/>
+<circle cx="444.0" cy="125.8" r="3" fill="#1E3A5F"/>
+<circle cx="462.0" cy="118.9" r="3" fill="#1E3A5F"/>
+<circle cx="372.0" cy="79.6" r="2.8" fill="#64748B"/>
+<text x="368.0" y="73.6" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#475569">63.5%</text>
+<text x="393.0" y="167.6" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#1E3A5F">53.3%</text>
+<text x="462.0" y="111.9" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#1E3A5F">58.2%</text>
+<line x1="48.0" y1="194" x2="48.0" y2="198" stroke="#9AA5B1" stroke-width="1"/>
+<text x="48.0" y="209" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#3E4C59">2000/01</text>
+<line x1="138.0" y1="194" x2="138.0" y2="198" stroke="#9AA5B1" stroke-width="1"/>
+<text x="138.0" y="209" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#3E4C59">2005/06</text>
+<line x1="228.0" y1="194" x2="228.0" y2="198" stroke="#9AA5B1" stroke-width="1"/>
+<text x="228.0" y="209" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#3E4C59">2010/11</text>
+<line x1="318.0" y1="194" x2="318.0" y2="198" stroke="#9AA5B1" stroke-width="1"/>
+<text x="318.0" y="209" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#3E4C59">2015/16</text>
+<line x1="390.0" y1="194" x2="390.0" y2="198" stroke="#9AA5B1" stroke-width="1"/>
+<text x="390.0" y="209" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#3E4C59">2019/20</text>
+<line x1="462.0" y1="194" x2="462.0" y2="198" stroke="#9AA5B1" stroke-width="1"/>
+<text x="462.0" y="209" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#3E4C59">2023/24</text>
+<line x1="548" y1="179.2" x2="804" y2="179.2" stroke="#ECEFF3" stroke-width="1"/>
+<text x="542" y="182.7" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#52606D">50%</text>
+<line x1="548" y1="142.2" x2="804" y2="142.2" stroke="#ECEFF3" stroke-width="1"/>
+<text x="542" y="145.7" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#52606D">55%</text>
+<line x1="548" y1="105.2" x2="804" y2="105.2" stroke="#ECEFF3" stroke-width="1"/>
+<text x="542" y="108.7" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#52606D">60%</text>
+<line x1="548" y1="68.2" x2="804" y2="68.2" stroke="#ECEFF3" stroke-width="1"/>
+<text x="542" y="71.7" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9.5" fill="#52606D">65%</text>
+<line x1="548" y1="194" x2="804" y2="194" stroke="#CBD2D9" stroke-width="1"/>
+<line x1="548.0" y1="194" x2="548.0" y2="198" stroke="#9AA5B1" stroke-width="1"/>
+<text x="548.0" y="209" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#3E4C59">2019/20</text>
+<line x1="612.0" y1="194" x2="612.0" y2="198" stroke="#9AA5B1" stroke-width="1"/>
+<text x="612.0" y="209" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#3E4C59">2020/21</text>
+<line x1="676.0" y1="194" x2="676.0" y2="198" stroke="#9AA5B1" stroke-width="1"/>
+<text x="676.0" y="209" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#3E4C59">2021/22</text>
+<line x1="740.0" y1="194" x2="740.0" y2="198" stroke="#9AA5B1" stroke-width="1"/>
+<text x="740.0" y="209" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#3E4C59">2022/23</text>
+<line x1="804.0" y1="194" x2="804.0" y2="198" stroke="#9AA5B1" stroke-width="1"/>
+<text x="804.0" y="209" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#3E4C59">2023/24</text>
+<polyline fill="none" stroke="#0F766E" stroke-width="2.4" points="548.0,125.5 612.0,92.4 676.0,88.1 740.0,81.7 804.0,72.5"/>
+<polyline fill="none" stroke="#1E3A5F" stroke-width="2.6" points="548.0,154.6 612.0,134.2 676.0,143.7 740.0,125.8 804.0,118.9"/>
+<rect x="545.0" y="122.5" width="6" height="6" fill="#0F766E"/>
+<circle cx="548.0" cy="154.6" r="3.4" fill="#1E3A5F"/>
+<rect x="609.0" y="89.4" width="6" height="6" fill="#0F766E"/>
+<circle cx="612.0" cy="134.2" r="3.4" fill="#1E3A5F"/>
+<rect x="673.0" y="85.1" width="6" height="6" fill="#0F766E"/>
+<circle cx="676.0" cy="143.7" r="3.4" fill="#1E3A5F"/>
+<rect x="737.0" y="78.7" width="6" height="6" fill="#0F766E"/>
+<circle cx="740.0" cy="125.8" r="3.4" fill="#1E3A5F"/>
+<rect x="801.0" y="69.5" width="6" height="6" fill="#0F766E"/>
+<circle cx="804.0" cy="118.9" r="3.4" fill="#1E3A5F"/>
+<text x="552.0" y="113.5" text-anchor="start" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.8" font-weight="600" fill="#0F766E">57.26%</text>
+<text x="550.0" y="169.6" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.8" font-weight="700" fill="#1E3A5F">53.32%</text>
+<text x="812" y="67.5" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" font-weight="700" fill="#0F766E">4 CCSS peers: 64.41%</text>
+<text x="812" y="79.5" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#0F766E">Share +7.16 pp</text>
+<text x="812" y="90.5" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#0F766E">Remand −9.0%</text>
+<text x="812" y="114.9" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="9" font-weight="700" fill="#1E3A5F">Ontario: 58.15%</text>
+<text x="812" y="126.9" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#1E3A5F">Share +4.83 pp</text>
+<text x="812" y="137.9" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#1E3A5F">Remand −1.4%</text>
+<text x="12" y="234" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="8.5" fill="#52606D">Source: Adapted from Statistics Canada, Table 35-10-0014-01. Peers exclude PEI (2022/2023 CCSS break), ICSS (NL, NB), ACS (QC, MB, YT, NT, NU) and published aggregate.</text>
+</svg>
+          <figcaption><strong>Figure 2.</strong> Panel A shows Ontario’s longer series (2000/2001–2023/2024) with disconnected lines across the 2003/2004 (ICSS) and 2019/2020 (CCSS, Note 9) breaks. In 2019/2020, Ontario added legal hold types to <em>Other custodial statuses</em> (jumping from 4,782 to 19,493), making a continuous trend across 2018/2019→2019/2020 invalid. Panel B compares Ontario with the four provinces continuously on CCSS from 2019/2020 to 2023/2024 (Alberta, British Columbia, Nova Scotia, Saskatchewan), calculated as the ratio of summed counts: peer remand events fell −8.98% (39,630→36,071) while peer share rose +7.16 pp (57.26%→64.41%).</figcaption>
+        </figure>
+
+        <div class="two-col">
+          <div class="card">
+            <h3>Implications for interpreting correctional workload</h3>
+            <ul>
+              <li><strong>Do not infer inflow growth from share alone:</strong> A 4.83 pp rise in remand share does not mean Ontario facilities processed more remand entries than in 2019/2020; total custodial intake was 7,645 events lower and remand intake 584 events lower.</li>
+              <li><strong>Composition still reshapes operational demand:</strong> Nearly three in five custodial admissions (58.15%) are now remand entries, which require rapid intake screening, bail-court scheduling, transport and short-term housing—different pressures from sentenced admissions, which declined by nearly 30%.</li>
+              <li><strong>Track community supervision separately:</strong> Ontario community admissions grew +11.20% (29,409→32,704) over 2019/2020–2023/2024, signalling higher non-custodial supervision volume alongside lower custodial intake.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Data limitations and scope boundaries</h3>
+            <ul>
+              <li><strong>Events, not unique people (Note 16):</strong> Each entry or status transfer (e.g., remand to sentenced custody) counts as an admission; one person can contribute multiple admissions in a fiscal year.</li>
+              <li><strong>Provincial/territorial scope only:</strong> Excludes federal penitentiary admissions (sentences of two years or more), except federal inmates temporarily held prior to transfer (Note 3).</li>
+              <li><strong>No causal or individual-level inference:</strong> Five annual aggregate totals support descriptive decomposition, not causal attribution of pandemic disruptions, bail policy decisions, judicial practice, length of stay, recidivism or programme effectiveness.</li>
+              <li><strong>Inter-jurisdictional caution (Notes 2, 4, 6, 7, 9):</strong> Survey transitions (Ontario 2019/2020; PEI 2022/2023) and operational definitions restrict direct provincial comparisons.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="question-box">
+          <strong>One question requiring additional evidence:</strong> <em>Did Ontario’s average daily remand population and median time spent on remand increase between 2019/2020 and 2023/2024 even though annual remand admission events stayed slightly below 2019/2020 levels?</em> Because Table 35-10-0014-01 measures admission flows (entries) rather than custodial stock or duration, answering this requires pairing admission counts with average daily custody counts (Statistics Canada Table 35-10-0154-01) and episode-duration or release microdata.
+        </div>
+
+        <footer>
+          <strong>Source &amp; attribution:</strong> Adapted from Statistics Canada, <em>Adult admissions to correctional services, 2000/2001–2023/2024</em>, <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510001401">Table 35-10-0014-01</a> (retrieved 20 December 2026), under the <a href="https://www.statcan.gc.ca/en/terms-conditions/open-licence">Statistics Canada Open Licence</a>. All derived shares, differences and peer-group ratios are independent calculations; no endorsement by Statistics Canada is implied. Key source notes: Notes 1–4 (survey coverage &amp; national aggregate), Note 9 (Ontario 2003/2004 ICSS &amp; 2019/2020 CCSS/legal hold breaks), Notes 16–21 (admission event and status definitions). Full documentation: <a href="../METHODS.md">METHODS.md</a>, <a href="methods_and_national_appendix.html">Methods &amp; National Context Appendix</a>, and <a href="../DATA_SOURCES.md">DATA_SOURCES.md</a>.
+        </footer>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      var b19 = document.getElementById("btn-base-2019");
+      var b20 = document.getElementById("btn-base-2020");
+      if (!b19 || !b20) return;
+      var views = {
+        "2019": {
+          remand: "−584 (−1.37%) vs 2019/2020",
+          custody: "−7,645 (−9.56%) vs 2019/2020",
+          share: "+4.83 pp vs 53.32% (Remand ÷ Total custody)",
+          sentenced: "−5,251 (−29.46%) vs 2019/2020",
+          status: "Showing pre-pandemic CCSS baseline (2019/2020): remand count fell while remand share rose."
+        },
+        "2020": {
+          remand: "+11,714 (+38.62%) vs 2020/2021",
+          custody: "+18,212 (+33.67%) vs 2020/2021",
+          share: "+2.08 pp vs 56.08% (Remand ÷ Total custody)",
+          sentenced: "+3,551 (+39.37%) vs 2020/2021",
+          status: "Showing pandemic-trough sensitivity baseline (2020/2021): both remand count and remand share rose."
+        }
+      };
+      function select(key) {
+        var v = views[key];
+        document.getElementById("kpi-remand-note").textContent = v.remand;
+        document.getElementById("kpi-custody-note").textContent = v.custody;
+        document.getElementById("kpi-share-note").textContent = v.share;
+        document.getElementById("kpi-sentenced-note").textContent = v.sentenced;
+        document.getElementById("baseline-status").textContent = v.status;
+        b19.setAttribute("aria-pressed", key === "2019" ? "true" : "false");
+        b20.setAttribute("aria-pressed", key === "2020" ? "true" : "false");
+      }
+      b19.addEventListener("click", function () { select("2019"); });
+      b20.addEventListener("click", function () { select("2020"); });
+    })();
+  </script>
+</body>
+</html>
